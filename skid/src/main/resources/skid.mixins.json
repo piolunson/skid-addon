@@ -1,0 +1,53 @@
+{
+  "required": true,
+  "package": "com.skid.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerInteractionManagerMixin",
+    "entity.player.MixinLivingEntityRenderer",
+    "FriendsInjector",
+    "MixinConnectScreen",
+    "MixinItemUsageContext",
+    "MixinKeyboardInput",
+    "PlayerUtilsMixin",
+    "accessor.AccessorAnvilScreen",
+    "accessor.AccessorBundlePacket",
+    "accessor.AccessorCrystalAura",
+    "accessor.AccessorClientPlayerInteractionManager",
+    "accessor.AccessorClientWorld",
+    "accessor.AccessorGameOptions",
+    "accessor.AccessorKeyBinding",
+    "accessor.AccessorInput",
+    "entity.player.MixinPlayerListEntry",
+    "game.MixinSplashTextResourceSupplier",
+    "game.MixinTitleScreen",
+    "network.MixinClientPlayerEntity",
+    "network.MixinClientPlayNetworkHandler",
+    "render.MixinEntityRenderer",
+    "render.MixinRenderTickCounter",
+    "render.MixinWorldRenderer",
+    "world.MixinClientWorld",
+    "render.MixinWorldRendererBreaking"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "MixinClientConnection",
+    "accessor.AccessorAnvilScreenHandler",
+    "accessor.AccessorClientConnection",
+    "accessor.AccessorEntityVelocityUpdateS2CPacket",
+    "accessor.AccessorMinecraftClient",
+    "block.MixinBlock",
+    "block.MixinSlimeBlock",
+    "entity.IEntity",
+    "entity.MixinEntity",
+    "entity.player.MixinPlayerEntity",
+    "game.MixinMinecraftClient",
+    "meteor.MixinBetterTab",
+    "meteor.MixinWWidget",
+    "network.MixinDecoderHandler",
+    "network.MixinServerPlayerEntity",
+    "world.MixinBlockCollisionSpliterator"
+  ]
+}

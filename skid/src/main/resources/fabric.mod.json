@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "skid",
+  "version": "${version}",
+  "name": "#1 skid by piolunson",
+  "description": "All-in-one Meteor Client addon: Skid (ex-Genyo) + Vector + Meteor Rejects + Book Dupe.",
+  "authors": [
+    "piolunson",
+    "wuritz",
+    "Barnika18",
+    "Awakeyv",
+    "cally72jhb",
+    "Cloudburst",
+    "StormyBytes",
+    "AntiCope"
+  ],
+  "contact": {
+    "homepage": "https://github.com/piolunson/skid-addon",
+    "repo": "https://github.com/piolunson/skid-addon"
+  },
+  "icon": "assets/skid/icon.png",
+  "accessWidener": "skid.accesswidener",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.skid.core.sound.SoundLoader"
+    ],
+    "meteor": [
+      "com.skid.Skid",
+      "com.skid.vector.VectorAddon"
+    ]
+  },
+  "mixins": [
+    "skid.mixins.json",
+    "vector-addon.mixins.json"
+  ],
+  "custom": {
+    "meteor-client:color": "0,242,255",
+    "github:sha": "${gh_hash}"
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": [
+      "${mc_version}"
+    ],
+    "meteor-client": "*"
+  },
+  "license": "GPL-3.0"
+}

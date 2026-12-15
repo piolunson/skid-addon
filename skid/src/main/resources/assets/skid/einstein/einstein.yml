@@ -1,0 +1,238 @@
+{0: {answers: {A: '279', B: '289', C: '299', D: '361'}, correct: '289', difficulty: Hard,
+    index: '0', question: 'What is 17^2?'}, 1: {answers: {A: '1728', B: '1331', C: '2197',
+      D: '2048'}, correct: '2197', difficulty: Hard, index: '1', question: 'What is
+      13^3?'}, 2: {answers: {A: '720', B: '5040', C: '40320', D: '362880'}, correct: '5040',
+    difficulty: Hard, index: '2', question: 'What is 7!?'}, 3: {answers: {A: '6',
+      B: '9', C: '18', D: '36'}, correct: '18', difficulty: Hard, index: '3', question: 'What
+      is gcd(252,198)?'}, 4: {answers: {A: '70', B: '140', C: '280', D: '210'}, correct: '140',
+    difficulty: Hard, index: '4', question: 'What is lcm(14,20)?'}, 5: {answers: {
+      A: '1000', B: '1024', C: '2048', D: '512'}, correct: '1024', difficulty: Hard,
+    index: '5', question: 'What is 2^10?'}, 6: {answers: {A: '12', B: '18', C: '24',
+      D: '16'}, correct: '12', difficulty: Hard, index: '6', question: "What is \u03C6\
+      (36)?"}, 7: {answers: {A: '1', B: '3', C: '7', D: '9'}, correct: '7', difficulty: Hard,
+    index: '7', question: 'What is the last digit of 7^2025?'}, 8: {answers: {A: '364',
+      B: '495', C: '792', D: '220'}, correct: '495', difficulty: Hard, index: '8',
+    question: 'What is C(12,4)?'}, 9: {answers: {A: '1260', B: '1440', C: '1620',
+      D: '1800'}, correct: '1440', difficulty: Hard, index: '9', question: 'What is
+      the sum of interior angles of a decagon?'}, 10: {answers: {A: '1', B: '11',
+      C: '13', D: '17'}, correct: '11', difficulty: Hard, index: '10', question: 'What
+      is det([[3,2],[5,7]])?'}, 11: {answers: {A: '34', B: '55', C: '89', D: '144'},
+    correct: '55', difficulty: Hard, index: '11', question: 'What is F10 (F1=1,F2=1)?'},
+  12: {answers: {A: '614', B: '604', C: '624', D: '544'}, correct: '604', difficulty: Hard,
+    index: '12', question: "What is 9^3\u22125^3?"}, 13: {answers: {A: '18', B: '24',
+      C: '30', D: '36'}, correct: '24', difficulty: Hard, index: '13', question: 'What
+      is the number of divisors of 360?'}, 14: {answers: {A: '0', B: '1', C: '5',
+      D: '12'}, correct: '0', difficulty: Hard, index: '14', question: 'What is the
+      remainder when 1001 is divided by 13?'}, 15: {answers: {A: '12', B: '13', C: '14',
+      D: '15'}, correct: '13', difficulty: Hard, index: '15', question: 'What is log2(8192)?'},
+  16: {answers: {A: '6561', B: '729', C: '2187', D: '8192'}, correct: '6561', difficulty: Hard,
+    index: '16', question: 'What is 3^8?'}, 17: {answers: {A: '11', B: '13', C: '17',
+      D: '19'}, correct: '13', difficulty: Hard, index: '17', question: 'What is the
+      smallest prime factor of 221?'}, 18: {answers: {A: '1', B: '9', C: '3', D: '0'},
+    correct: '1', difficulty: Hard, index: '18', question: 'What is 0.999... as a
+      fraction?'}, 19: {answers: {A: '56', B: '64', C: '70', D: '84'}, correct: '56',
+    difficulty: Hard, index: '19', question: 'What is C(8,3)?'}, 20: {answers: {A: '1',
+      B: '2', C: '3', D: '4'}, correct: '3', difficulty: Hard, index: '20', question: 'What
+      is 15 mod 4?'}, 21: {answers: {A: '80', B: '40', C: '160', D: '320'}, correct: '80',
+    difficulty: Hard, index: '21', question: 'What is (d/dx)x^5 at x=2?'}, 22: {answers: {
+      A: '1', B: '3', C: '0', D: '2'}, correct: '1', difficulty: Hard, index: '22',
+    question: "What is \u222B0^1 3x^2 dx?"}, 23: {answers: {A: '1225', B: '1275',
+      C: '1325', D: '1375'}, correct: '1275', difficulty: Hard, index: '23', question: 'What
+      is the sum of the first 50 positive integers?'}, 24: {answers: {A: '1048576',
+      B: '524288', C: '2097152', D: '262144'}, correct: '1048576', difficulty: Hard,
+    index: '24', question: 'What is 2^20?'}, 25: {answers: {A: '935', B: '1001', C: '1003',
+      D: '1099'}, correct: '1001', difficulty: Hard, index: '25', question: "What\
+      \ is 11\xD713\xD77?"}, 26: {answers: {A: '84', B: '96', C: '104', D: '112'},
+    correct: '96', difficulty: Hard, index: '26', question: "What is 14^2\u221210^2?"},
+  27: {answers: {A: '48', B: '60', C: '72', D: '96'}, correct: '72', difficulty: Hard,
+    index: '27', question: "What is 3\xD74!?"}, 28: {answers: {A: '120', B: '360',
+      C: '720', D: '840'}, correct: '720', difficulty: Hard, index: '28', question: 'What
+      is the number of permutations of 6 distinct items?'}, 29: {answers: {A: Zero,
+      B: Infinity, C: Undefined, D: One}, correct: Undefined, difficulty: Hard, index: '29',
+    question: 'What is 1/0?'}, 30: {answers: {A: '4', B: '8', C: '16', D: '36'}, correct: '16',
+    difficulty: Hard, index: '30', question: "What is the discriminant of x^2\u2212\
+      10x+21?"}, 31: {answers: {A: '2', B: '3', C: '4', D: '6'}, correct: '3', difficulty: Hard,
+    index: '31', question: "What is the larger root of x^2\u22125x+6=0?"}, 32: {answers: {
+      A: '998001', B: '999000', C: '1000001', D: '997002'}, correct: '998001', difficulty: Hard,
+    index: '32', question: "What is 999\xD7999?"}, 33: {answers: {A: '1', B: '2',
+      C: '3', D: '4'}, correct: '2', difficulty: Hard, index: '33', question: 'What
+      is 23 mod 7?'}, 34: {answers: {A: '3', B: '5', C: '8', D: '10'}, correct: '3',
+    difficulty: Hard, index: '34', question: "What is the smallest positive solution\
+      \ to x\u22613 (mod 5)?"}, 35: {answers: {A: '78125', B: '16807', C: '59049',
+      D: '65536'}, correct: '78125', difficulty: Hard, index: '35', question: 'What
+      is 5^7?'}, 36: {answers: {A: '0', B: '1', C: '2', D: '3'}, correct: '1', difficulty: Hard,
+    index: '36', question: 'What is the remainder when 2^100 is divided by 3?'}, 37: {
+    answers: {A: '22', B: '24', C: '25', D: '26'}, correct: '24', difficulty: Hard,
+    index: '37', question: 'What is the number of trailing zeros in 100!?'}, 38: {
+    answers: {A: '23', B: '25', C: '26', D: '28'}, correct: '26', difficulty: Hard,
+    index: '38', question: 'What is the sum of digits of 2^15?'}, 39: {answers: {
+      A: '10', B: '12', C: '14', D: '16'}, correct: '12', difficulty: Hard, index: '39',
+    question: "What is the radius of a circle with area 144\u03C0?"}, 40: {answers: {
+      A: '18', B: '20', C: '22', D: '24'}, correct: '20', difficulty: Hard, index: '40',
+    question: 'What is the arithmetic mean of 12 and 28?'}, 41: {answers: {A: '125',
+      B: '145', C: '161', D: '225'}, correct: '145', difficulty: Hard, index: '41',
+    question: 'What is 3^4+4^3?'}, 42: {answers: {A: '768', B: '752', C: '1024', D: '640'},
+    correct: '768', difficulty: Hard, index: '42', question: 'What is 2^8+2^9?'},
+  43: {answers: {A: '12', B: '7', C: '19', D: '5'}, correct: '12', difficulty: Hard,
+    index: '43', question: "What is the product of roots of x^2\u22127x+12=0?"}, 44: {
+    answers: {A: '20', B: '30', C: '40', D: '50'}, correct: '40', difficulty: Hard,
+    index: '44', question: 'What is the coefficient of x^3 in (x+2)^5?'}, 45: {answers: {
+      A: '511', B: '1023', C: '1025', D: '2047'}, correct: '1023', difficulty: Hard,
+    index: '45', question: 'What is 1+2+4+8+...+2^9?'}, 46: {answers: {A: '32', B: '33',
+      C: '34', D: '35'}, correct: '33', difficulty: Hard, index: '46', question: "What\
+      \ is \u230A100/3\u230B?"}, 47: {answers: {A: '97', B: '99', C: '101', D: '103'},
+    correct: '101', difficulty: Hard, index: '47', question: 'What is the smallest
+      prime greater than 100?'}, 48: {answers: {A: '169', B: '181', C: '193', D: '205'},
+    correct: '169', difficulty: Hard, index: '48', question: 'What is 12^2+5^2?'},
+  49: {answers: {A: '4', B: '7', C: '8', D: '9'}, correct: '4', difficulty: Hard,
+    index: '49', question: 'What is the inverse of 3 modulo 11?'}, 50: {answers: {
+      A: '3', B: '4', C: '5', D: '6'}, correct: '4', difficulty: Easy, index: '50',
+    question: 'What is 2+2?'}, 51: {answers: {A: '1', B: '2', C: '3', D: '4'}, correct: '2',
+    difficulty: Easy, index: '51', question: "What is 5\u22123?"}, 52: {answers: {
+      A: '4', B: '5', C: '6', D: '7'}, correct: '5', difficulty: Easy, index: '52',
+    question: 'What is 10/2?'}, 53: {answers: {A: '6', B: '8', C: '9', D: '12'}, correct: '9',
+    difficulty: Easy, index: '53', question: "What is 3\xD73?"}, 54: {answers: {A: '10',
+      B: '11', C: '12', D: '13'}, correct: '12', difficulty: Easy, index: '54', question: 'What
+      is 7+5?'}, 55: {answers: {A: '2', B: '3', C: '4', D: '5'}, correct: '4', difficulty: Easy,
+    index: '55', question: "What is 6\u22122?"}, 56: {answers: {A: '2', B: '3', C: '4',
+      D: '5'}, correct: '3', difficulty: Easy, index: '56', question: "What is 9\u2212\
+      6?"}, 57: {answers: {A: '1', B: '2', C: '3', D: '4'}, correct: '2', difficulty: Easy,
+    index: '57', question: 'What is 8/4?'}, 58: {answers: {A: '10', B: '12', C: '14',
+      D: '16'}, correct: '12', difficulty: Easy, index: '58', question: "What is 2\xD7\
+      6?"}, 59: {answers: {A: '10', B: '11', C: '12', D: '13'}, correct: '12', difficulty: Easy,
+    index: '59', question: 'What is 11+1?'}, 60: {answers: {A: '20', B: '25', C: '30',
+      D: '35'}, correct: '25', difficulty: Easy, index: '60', question: "What is 5\xD7\
+      5?"}, 61: {answers: {A: '6', B: '7', C: '8', D: '9'}, correct: '8', difficulty: Easy,
+    index: '61', question: "What is 15\u22127?"}, 62: {answers: {A: '2', B: '3', C: '4',
+      D: '5'}, correct: '4', difficulty: Easy, index: '62', question: 'What is 12/3?'},
+  63: {answers: {A: '12', B: '14', C: '16', D: '18'}, correct: '16', difficulty: Easy,
+    index: '63', question: "What is 4\xD74?"}, 64: {answers: {A: '5', B: '8', C: '10',
+      D: '12'}, correct: '10', difficulty: Easy, index: '64', question: "What is 20\u2212\
+      10?"}, 65: {answers: {A: '18', B: '19', C: '20', D: '21'}, correct: '20', difficulty: Easy,
+    index: '65', question: 'What is 14+6?'}, 66: {answers: {A: '7', B: '8', C: '9',
+      D: '10'}, correct: '9', difficulty: Easy, index: '66', question: "What is 18\u2212\
+      9?"}, 67: {answers: {A: '15', B: '18', C: '20', D: '25'}, correct: '20', difficulty: Easy,
+    index: '67', question: "What is 10\xD72?"}, 68: {answers: {A: '9', B: '10', C: '11',
+      D: '12'}, correct: '10', difficulty: Easy, index: '68', question: "What is 21\u2212\
+      11?"}, 69: {answers: {A: '8', B: '9', C: '10', D: '11'}, correct: '10', difficulty: Easy,
+    index: '69', question: 'What is 3+7?'}, 70: {answers: {A: '16', B: '17', C: '18',
+      D: '19'}, correct: '18', difficulty: Easy, index: '70', question: 'What is 9+9?'},
+  71: {answers: {A: '14', B: '15', C: '16', D: '18'}, correct: '16', difficulty: Easy,
+    index: '71', question: "What is 8\xD72?"}, 72: {answers: {A: '15', B: '18', C: '20',
+      D: '25'}, correct: '20', difficulty: Easy, index: '72', question: "What is 25\u2212\
+      5?"}, 73: {answers: {A: '5', B: '6', C: '7', D: '8'}, correct: '6', difficulty: Easy,
+    index: '73', question: 'What is 30/5?'}, 74: {answers: {A: '8', B: '9', C: '10',
+      D: '11'}, correct: '10', difficulty: Easy, index: '74', question: 'What is 4+6?'},
+  75: {answers: {A: '11', B: '12', C: '13', D: '14'}, correct: '13', difficulty: Easy,
+    index: '75', question: 'What is 5+8?'}, 76: {answers: {A: '12', B: '13', C: '14',
+      D: '15'}, correct: '14', difficulty: Easy, index: '76', question: "What is 7\xD7\
+      2?"}, 77: {answers: {A: '6', B: '7', C: '8', D: '9'}, correct: '8', difficulty: Easy,
+    index: '77', question: "What is 16\u22128?"}, 78: {answers: {A: '8', B: '9', C: '10',
+      D: '11'}, correct: '9', difficulty: Easy, index: '78', question: 'What is 18/2?'},
+  79: {answers: {A: '14', B: '15', C: '16', D: '17'}, correct: '15', difficulty: Easy,
+    index: '79', question: 'What is 6+9?'}, 80: {answers: {A: '9', B: '10', C: '11',
+      D: '12'}, correct: '11', difficulty: Easy, index: '80', question: 'What is 2+9?'},
+  81: {answers: {A: '4', B: '5', C: '6', D: '7'}, correct: '5', difficulty: Easy,
+    index: '81', question: 'What is 20/4?'}, 82: {answers: {A: '6', B: '7', C: '8',
+      D: '9'}, correct: '8', difficulty: Easy, index: '82', question: "What is 12\u2212\
+      4?"}, 83: {answers: {A: '11', B: '12', C: '13', D: '14'}, correct: '13', difficulty: Easy,
+    index: '83', question: 'What is 10+3?'}, 84: {answers: {A: '13', B: '14', C: '15',
+      D: '16'}, correct: '15', difficulty: Easy, index: '84', question: 'What is 8+7?'},
+  85: {answers: {A: '14', B: '15', C: '16', D: '18'}, correct: '16', difficulty: Easy,
+    index: '85', question: "What is 2\xD78?"}, 86: {answers: {A: '10', B: '12', C: '14',
+      D: '15'}, correct: '15', difficulty: Easy, index: '86', question: "What is 30\u2212\
+      15?"}, 87: {answers: {A: '14', B: '15', C: '16', D: '17'}, correct: '15', difficulty: Easy,
+    index: '87', question: 'What is 9+6?'}, 88: {answers: {A: '15', B: '16', C: '17',
+      D: '18'}, correct: '18', difficulty: Easy, index: '88', question: "What is 6\xD7\
+      3?"}, 89: {answers: {A: '7', B: '8', C: '9', D: '10'}, correct: '9', difficulty: Easy,
+    index: '89', question: "What is 14\u22125?"}, 90: {answers: {A: '9', B: '10',
+      C: '11', D: '12'}, correct: '11', difficulty: Easy, index: '90', question: 'What
+      is 7+4?'}, 91: {answers: {A: '9', B: '10', C: '11', D: '12'}, correct: '11',
+    difficulty: Easy, index: '91', question: 'What is 5+6?'}, 92: {answers: {A: '3',
+      B: '4', C: '5', D: '6'}, correct: '5', difficulty: Easy, index: '92', question: 'What
+      is 15/3?'}, 93: {answers: {A: '16', B: '17', C: '18', D: '19'}, correct: '18',
+    difficulty: Easy, index: '93', question: "What is 2\xD79?"}, 94: {answers: {A: '18',
+      B: '19', C: '20', D: '21'}, correct: '20', difficulty: Easy, index: '94', question: 'What
+      is 12+8?'}, 95: {answers: {A: '8', B: '9', C: '10', D: '11'}, correct: '9',
+    difficulty: Easy, index: '95', question: "What is 11\u22122?"}, 96: {answers: {
+      A: '11', B: '12', C: '13', D: '14'}, correct: '13', difficulty: Easy, index: '96',
+    question: 'What is 4+9?'}, 97: {answers: {A: '18', B: '19', C: '20', D: '21'},
+    correct: '21', difficulty: Easy, index: '97', question: "What is 3\xD77?"}, 98: {
+    answers: {A: '5', B: '6', C: '7', D: '8'}, correct: '7', difficulty: Easy, index: '98',
+    question: "What is 13\u22126?"}, 99: {answers: {A: '12', B: '13', C: '14', D: '15'},
+    correct: '13', difficulty: Easy, index: '99', question: 'What is 8+5?'}, 100: {
+    answers: {A: '1', B: '2', C: '3', D: '4'}, correct: '2', difficulty: Easy, index: '100',
+    question: 'What is 1+1?'}, 101: {answers: {A: '4', B: '5', C: '6', D: '7'}, correct: '5',
+    difficulty: Easy, index: '101', question: 'What is 2+3?'}, 102: {answers: {A: '1',
+      B: '2', C: '3', D: '4'}, correct: '2', difficulty: Easy, index: '102', question: "What\
+      \ is 4\u22122?"}, 103: {answers: {A: '1', B: '2', C: '3', D: '4'}, correct: '2',
+    difficulty: Easy, index: '103', question: 'What is 6/3?'}, 104: {answers: {A: '5',
+      B: '6', C: '7', D: '8'}, correct: '6', difficulty: Easy, index: '104', question: "What\
+      \ is 3\xD72?"}, 105: {answers: {A: '2', B: '3', C: '4', D: '5'}, correct: '3',
+    difficulty: Easy, index: '105', question: "What is 7\u22124?"}, 106: {answers: {
+      A: '2', B: '3', C: '4', D: '5'}, correct: '3', difficulty: Easy, index: '106',
+    question: 'What is 9/3?'}, 107: {answers: {A: '4', B: '5', C: '6', D: '7'}, correct: '5',
+    difficulty: Easy, index: '107', question: "What is 8\u22123?"}, 108: {answers: {
+      A: '6', B: '7', C: '8', D: '9'}, correct: '8', difficulty: Easy, index: '108',
+    question: "What is 2\xD74?"}, 109: {answers: {A: '10', B: '11', C: '12', D: '13'},
+    correct: '12', difficulty: Easy, index: '109', question: 'What is 5+7?'}, 110: {
+    answers: {A: '10', B: '11', C: '12', D: '13'}, correct: '12', difficulty: Easy,
+    index: '110', question: 'What is 6+6?'}, 111: {answers: {A: '10', B: '11', C: '12',
+      D: '13'}, correct: '11', difficulty: Easy, index: '111', question: 'What is
+      3+8?'}, 112: {answers: {A: '5', B: '6', C: '7', D: '8'}, correct: '7', difficulty: Easy,
+    index: '112', question: "What is 9\u22122?"}, 113: {answers: {A: '5', B: '8',
+      C: '10', D: '12'}, correct: '10', difficulty: Easy, index: '113', question: 'What
+      is 20/2?'}, 114: {answers: {A: '12', B: '13', C: '14', D: '15'}, correct: '14',
+    difficulty: Easy, index: '114', question: "What is 2\xD77?"}, 115: {answers: {
+      A: '13', B: '14', C: '15', D: '16'}, correct: '14', difficulty: Easy, index: '115',
+    question: 'What is 5+9?'}, 116: {answers: {A: '7', B: '8', C: '9', D: '10'}, correct: '9',
+    difficulty: Easy, index: '116', question: "What is 15\u22126?"}, 117: {answers: {
+      A: '7', B: '8', C: '9', D: '10'}, correct: '9', difficulty: Easy, index: '117',
+    question: 'What is 3+6?'}, 118: {answers: {A: '9', B: '10', C: '11', D: '12'},
+    correct: '10', difficulty: Easy, index: '118', question: 'What is 2+8?'}, 119: {
+    answers: {A: '10', B: '11', C: '12', D: '13'}, correct: '11', difficulty: Easy,
+    index: '119', question: 'What is 4+7?'}, 120: {answers: {A: '7', B: '8', C: '9',
+      D: '10'}, correct: '9', difficulty: Easy, index: '120', question: "What is 12\u2212\
+      3?"}, 121: {answers: {A: '5', B: '6', C: '7', D: '8'}, correct: '6', difficulty: Easy,
+    index: '121', question: 'What is 18/3?'}, 122: {answers: {A: '13', B: '14', C: '15',
+      D: '16'}, correct: '14', difficulty: Easy, index: '122', question: 'What is
+      9+5?'}, 123: {answers: {A: '11', B: '12', C: '13', D: '14'}, correct: '13',
+    difficulty: Easy, index: '123', question: 'What is 7+6?'}, 124: {answers: {A: '6',
+      B: '7', C: '8', D: '9'}, correct: '8', difficulty: Easy, index: '124', question: "What\
+      \ is 4\xD72?"}, 125: {answers: {A: '5', B: '6', C: '7', D: '8'}, correct: '6',
+    difficulty: Easy, index: '125', question: "What is 10\u22124?"}, 126: {answers: {
+      A: '9', B: '10', C: '11', D: '12'}, correct: '11', difficulty: Easy, index: '126',
+    question: 'What is 6+5?'}, 127: {answers: {A: '2', B: '3', C: '4', D: '5'}, correct: '3',
+    difficulty: Easy, index: '127', question: 'What is 12/4?'}, 128: {answers: {A: '12',
+      B: '13', C: '14', D: '15'}, correct: '13', difficulty: Easy, index: '128', question: 'What
+      is 11+2?'}, 129: {answers: {A: '1', B: '2', C: '3', D: '4'}, correct: '2', difficulty: Easy,
+    index: '129', question: "What is 8\u22126?"}, 130: {answers: {A: '6', B: '7',
+      C: '8', D: '9'}, correct: '7', difficulty: Easy, index: '130', question: "What\
+      \ is 7\xD71?"}, 131: {answers: {A: '5', B: '6', C: '7', D: '8'}, correct: '6',
+    difficulty: Easy, index: '131', question: "What is 13\u22127?"}, 132: {answers: {
+      A: '12', B: '13', C: '14', D: '15'}, correct: '13', difficulty: Easy, index: '132',
+    question: 'What is 9+4?'}, 133: {answers: {A: '5', B: '6', C: '7', D: '8'}, correct: '6',
+    difficulty: Easy, index: '133', question: "What is 14\u22128?"}, 134: {answers: {
+      A: '1', B: '2', C: '3', D: '4'}, correct: '2', difficulty: Easy, index: '134',
+    question: 'What is 10/5?'}, 135: {answers: {A: '2', B: '3', C: '4', D: '5'}, correct: '4',
+    difficulty: Easy, index: '135', question: 'What is 16/4?'}, 136: {answers: {A: '12',
+      B: '13', C: '14', D: '15'}, correct: '14', difficulty: Easy, index: '136', question: 'What
+      is 2+12?'}, 137: {answers: {A: '7', B: '8', C: '9', D: '10'}, correct: '8',
+    difficulty: Easy, index: '137', question: "What is 11\u22123?"}, 138: {answers: {
+      A: '17', B: '18', C: '19', D: '20'}, correct: '19', difficulty: Easy, index: '138',
+    question: 'What is 15+4?'}, 139: {answers: {A: '10', B: '11', C: '12', D: '13'},
+    correct: '12', difficulty: Easy, index: '139', question: "What is 6\xD72?"}, 140: {
+    answers: {A: '16', B: '17', C: '18', D: '19'}, correct: '17', difficulty: Easy,
+    index: '140', question: 'What is 8+9?'}, 141: {answers: {A: '13', B: '14', C: '15',
+      D: '16'}, correct: '15', difficulty: Easy, index: '141', question: 'What is
+      7+8?'}, 142: {answers: {A: '17', B: '18', C: '19', D: '20'}, correct: '18',
+    difficulty: Easy, index: '142', question: 'What is 12+6?'}, 143: {answers: {A: '10',
+      B: '11', C: '12', D: '13'}, correct: '12', difficulty: Easy, index: '143', question: "What\
+      \ is 20\u22128?"}, 144: {answers: {A: '15', B: '16', C: '17', D: '18'}, correct: '17',
+    difficulty: Easy, index: '144', question: 'What is 14+3?'}, 145: {answers: {A: '9',
+      B: '10', C: '11', D: '12'}, correct: '10', difficulty: Easy, index: '145', question: "What\
+      \ is 19\u22129?"}, 146: {answers: {A: '2', B: '3', C: '4', D: '5'}, correct: '3',
+    difficulty: Easy, index: '146', question: 'What is 21/7?'}, 147: {answers: {A: '10',
+      B: '11', C: '12', D: '13'}, correct: '12', difficulty: Easy, index: '147', question: "What\
+      \ is 18\u22126?"}, 148: {answers: {A: '15', B: '18', C: '20', D: '25'}, correct: '20',
+    difficulty: Easy, index: '148', question: 'What is 10+10?'}}

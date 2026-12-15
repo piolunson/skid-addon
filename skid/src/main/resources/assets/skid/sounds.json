@@ -1,0 +1,52 @@
+{
+  "vine": {
+    "sounds": [
+      "skid:vine"
+    ]
+  },
+  "scream": {
+    "sounds": [
+      "skid:scream"
+    ]
+  },
+  "verstappen": {
+    "sounds": [
+      "skid:verstappen"
+    ]
+  },
+  "hamburger": {
+    "sounds": [
+      "skid:hamburger"
+    ]
+  },
+  "blackperson": {
+    "sounds": [
+      "skid:blackperson"
+    ]
+  },
+  "keypress": {
+    "sounds": [
+      "skid:keypress"
+    ]
+  },
+  "kiwi": {
+    "sounds": [
+      "skid:kiwi"
+    ]
+  },
+  "gui_hover": {
+    "sounds": [
+      "skid:gui_hover"
+    ]
+  },
+  "gui_click_left": {
+    "sounds": [
+      "skid:gui_click_left"
+    ]
+  },
+  "gui_click_right": {
+    "sounds": [
+      "skid:gui_click_right"
+    ]
+  }
+}

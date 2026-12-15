@@ -1,0 +1,45 @@
+plugins {
+    id 'base'
+}
+
+version = '1.0.0'
+group = 'com.piolunson.skid'
+
+def coreJar = file('skid/build/libs/skid-core-1.0.0.jar')
+def rejectsJar = file('rejects/build/libs/skid-rejects-1.0.0.jar')
+def finalJar = file("build/libs/skid-addon-${project.version}.jar")
+
+tasks.register('mergedJar') {
+    group = 'build'
+    description = 'Builds the yarn + Mojang sub-projects and merges them into one addon jar.'
+
+    dependsOn gradle.includedBuild('skid').task(':build')
+    dependsOn gradle.includedBuild('rejects').task(':build')
+
+    doLast {
+        if (!coreJar.exists()) throw new GradleException("Missing core jar: ${coreJar}")
+        if (!rejectsJar.exists()) throw new GradleException("Missing rejects jar: ${rejectsJar}")
+
+        finalJar.parentFile.mkdirs()
+        if (finalJar.exists()) finalJar.delete()
+
+        def proc = new ProcessBuilder(
+                'python3', file('scripts/merge_jars.py').absolutePath,
+                '--core', coreJar.absolutePath,
+                '--rejects', rejectsJar.absolutePath,
+                '--out', finalJar.absolutePath,
+                '--version', project.version.toString(),
+                '--license', file('LICENSE').absolutePath
+        ).redirectErrorStream(true).start()
+
+        proc.inputStream.eachLine { line -> logger.lifecycle(line) }
+        def exitCode = proc.waitFor()
+        if (exitCode != 0) throw new GradleException("merge_jars.py failed with exit code ${exitCode}")
+
+        if (!finalJar.exists()) throw new GradleException("Missing merged jar: ${finalJar}")
+    }
+}
+
+tasks.named('build') {
+    dependsOn 'mergedJar'
+}
