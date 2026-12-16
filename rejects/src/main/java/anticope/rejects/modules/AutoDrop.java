@@ -40,7 +40,7 @@ public class AutoDrop extends Module {
     private int timer = 0;
 
     public AutoDrop() {
-        super(MeteorRejectsAddon.CATEGORY, "auto-drop", "Automatically drops selected items from your inventory.");
+        super(RejectsCategories.MISC, "auto-drop", "Automatically drops selected items from your inventory.");
     }
 
     @Override

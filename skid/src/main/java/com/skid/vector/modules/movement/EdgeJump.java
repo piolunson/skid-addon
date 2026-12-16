@@ -1,5 +1,7 @@
 package com.skid.vector.modules.movement;
 
+import com.skid.Skid;
+
 import com.skid.vector.events.JumpEvent;
 import com.google.common.collect.Streams;
 import meteordevelopment.meteorclient.events.world.TickEvent;
@@ -55,7 +57,7 @@ public class EdgeJump extends Module {
     // Constructor
 
     public EdgeJump() {
-        super(Categories.Movement, "edge-jump", "Automatically jumps at the edges of blocks.");
+        super(Skid.MOVEMENT, "edge-jump", "Automatically jumps at the edges of blocks.");
     }
 
     // Overrides

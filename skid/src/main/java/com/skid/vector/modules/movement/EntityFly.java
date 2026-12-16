@@ -1,5 +1,7 @@
 package com.skid.vector.modules.movement;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.entity.EntityMoveEvent;
 import meteordevelopment.meteorclient.mixininterface.IVec3d;
 import meteordevelopment.meteorclient.settings.DoubleSetting;
@@ -45,7 +47,7 @@ public class EntityFly extends Module {
     // Constructor
 
     public EntityFly() {
-        super(Categories.Movement, "entity-fly", "Allows you to fly with any entity.");
+        super(Skid.MOVEMENT, "entity-fly", "Allows you to fly with any entity.");
     }
 
     // Living Entity Move Event

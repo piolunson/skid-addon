@@ -53,7 +53,7 @@ public class AntiVanish extends Module {
     private int timer = 0;
 
     public AntiVanish() {
-        super(MeteorRejectsAddon.CATEGORY, "anti-vanish", "Notifies user when a admin uses /vanish");
+        super(RejectsCategories.MISC, "anti-vanish", "Notifies user when a admin uses /vanish");
     }
 
     @Override

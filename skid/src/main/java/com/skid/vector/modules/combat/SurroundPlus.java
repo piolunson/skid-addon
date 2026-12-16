@@ -1,5 +1,7 @@
 package com.skid.vector.modules.combat;
 
+import com.skid.Skid;
+
 import com.skid.vector.utils.Utils;
 import meteordevelopment.meteorclient.events.game.GameLeftEvent;
 import meteordevelopment.meteorclient.events.meteor.KeyEvent;
@@ -228,7 +230,7 @@ public class SurroundPlus extends Module {
     // Constructor
 
     public SurroundPlus() {
-        super(Categories.Combat, "surround-plus", "Surrounds you in blocks to prevent you from taking explosion damage.");
+        super(Skid.COMBAT, "surround-plus", "Surrounds you in blocks to prevent you from taking explosion damage.");
     }
 
     private List<BlockPos> crystals;

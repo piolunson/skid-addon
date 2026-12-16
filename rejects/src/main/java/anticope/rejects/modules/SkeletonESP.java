@@ -48,7 +48,7 @@ public class SkeletonESP extends Module {
     private final Color color = new Color();
 
     public SkeletonESP() {
-        super(MeteorRejectsAddon.CATEGORY, "skeleton-esp", "Looks cool as fuck");
+        super(RejectsCategories.VISUAL, "skeleton-esp", "Looks cool as fuck");
         freecam = Modules.get().get(Freecam.class);
     }
 

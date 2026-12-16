@@ -12,7 +12,7 @@ import net.minecraft.world.phys.Vec3;
 
 public class RoboWalk extends Module {
     public RoboWalk() {
-        super(MeteorRejectsAddon.CATEGORY, "robo-walk", "Bypasses LiveOverflow movement check.");
+        super(RejectsCategories.MOVEMENT, "robo-walk", "Bypasses LiveOverflow movement check.");
     }
 
     private double smooth(double d) {

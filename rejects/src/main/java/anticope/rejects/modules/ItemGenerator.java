@@ -40,7 +40,7 @@ public class ItemGenerator extends Module {
     private final RandomSource random = RandomSource.create();
 
     public ItemGenerator() {
-        super(MeteorRejectsAddon.CATEGORY, "item-generator", "Generates random items and drops them on the ground. Creative mode only.");
+        super(RejectsCategories.MISC, "item-generator", "Generates random items and drops them on the ground. Creative mode only.");
     }
 
     @Override

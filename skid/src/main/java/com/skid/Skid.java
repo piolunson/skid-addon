@@ -45,11 +45,11 @@ public class Skid extends MeteorAddon {
     public static final Logger LOG = LogUtils.getLogger();
 
     // Categories
-    public static final Category COMBAT = new Category("G-COMBAT", Items.MILK_BUCKET.getDefaultStack());
-    public static final Category MISC = new Category("G-MISC", Items.MILK_BUCKET.getDefaultStack());
-    public static final Category MOVEMENT = new Category("G-MOVE", Items.MILK_BUCKET.getDefaultStack());
-    public static final Category VISUAL = new Category("G-VISUAL", Items.MILK_BUCKET.getDefaultStack());
-    public static final Category WORLD = new Category("G-WORLD", Items.MILK_BUCKET.getDefaultStack());
+    public static final Category COMBAT = new Category("Skid Combat", Items.MILK_BUCKET.getDefaultStack());
+    public static final Category MISC = new Category("Skid Misc", Items.MILK_BUCKET.getDefaultStack());
+    public static final Category MOVEMENT = new Category("Skid Movement", Items.MILK_BUCKET.getDefaultStack());
+    public static final Category VISUAL = new Category("Skid Visual", Items.MILK_BUCKET.getDefaultStack());
+    public static final Category WORLD = new Category("Skid World", Items.MILK_BUCKET.getDefaultStack());
 
     public static final List<Category> CATEGORIES = new ArrayList<>();
 

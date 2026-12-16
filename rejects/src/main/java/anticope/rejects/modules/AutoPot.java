@@ -89,7 +89,7 @@ public class AutoPot extends Module {
     private boolean wasBaritone;
 
     public AutoPot() {
-        super(MeteorRejectsAddon.CATEGORY, "auto-pot", "Automatically Drinks Potions");
+        super(RejectsCategories.COMBAT, "auto-pot", "Automatically Drinks Potions");
     }
 
     // TODO : Add option to scan whole inv - then either swap item to hotbar if full or just place in first empty slot

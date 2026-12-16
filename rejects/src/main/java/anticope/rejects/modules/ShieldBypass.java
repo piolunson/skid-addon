@@ -34,7 +34,7 @@ public class ShieldBypass extends Module {
     );
 
     public ShieldBypass() {
-        super(MeteorRejectsAddon.CATEGORY, "shield-bypass", "Attempts to teleport you behind enemies to bypass shields.");
+        super(RejectsCategories.COMBAT, "shield-bypass", "Attempts to teleport you behind enemies to bypass shields.");
     }
 
     @EventHandler

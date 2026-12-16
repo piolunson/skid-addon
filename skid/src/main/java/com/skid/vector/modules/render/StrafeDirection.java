@@ -1,5 +1,7 @@
 package com.skid.vector.modules.render;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.render.Render3DEvent;
 import meteordevelopment.meteorclient.settings.*;
 import meteordevelopment.meteorclient.systems.modules.Categories;
@@ -56,7 +58,7 @@ public class StrafeDirection extends Module {
     // Constructor
 
     public StrafeDirection() {
-        super(Categories.Render, "strafe-direction", "Used for diagonal walking in vanilla.");
+        super(Skid.MOVEMENT, "strafe-direction", "Used for diagonal walking in vanilla.");
     }
 
     // Events

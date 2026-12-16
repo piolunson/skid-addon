@@ -118,7 +118,7 @@ public class PacketFly extends Module {
     private int teleportID = 0;
 
     public PacketFly() {
-        super(MeteorRejectsAddon.CATEGORY, "packet-fly", "Fly using packets.");
+        super(RejectsCategories.MOVEMENT, "packet-fly", "Fly using packets.");
     }
 
     @EventHandler

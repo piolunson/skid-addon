@@ -28,7 +28,7 @@ public class VehicleOneHit extends Module {
     private boolean sending = false;
 
     public VehicleOneHit() {
-        super(MeteorRejectsAddon.CATEGORY, "vehicle-one-hit", "Destroy vehicles with one hit.");
+        super(RejectsCategories.COMBAT, "vehicle-one-hit", "Destroy vehicles with one hit.");
     }
 
     @EventHandler

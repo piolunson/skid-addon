@@ -69,7 +69,7 @@ public class AutoRename extends Module {
     );
 
     public AutoRename() {
-        super(MeteorRejectsAddon.CATEGORY, "auto-rename", "Automatically renames items at an anvil. Can also label shulkers and bundles based on their contents.");
+        super(RejectsCategories.MISC, "auto-rename", "Automatically renames items at an anvil. Can also label shulkers and bundles based on their contents.");
     }
 
     private int delayLeft = 0;

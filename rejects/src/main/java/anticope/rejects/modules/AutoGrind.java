@@ -48,7 +48,7 @@ public class AutoGrind extends Module {
     );
 
     public AutoGrind() {
-        super(MeteorRejectsAddon.CATEGORY, "auto-grind", "Automatically disenchants items.");
+        super(RejectsCategories.MISC, "auto-grind", "Automatically disenchants items.");
     }
 
     @EventHandler

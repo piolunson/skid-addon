@@ -34,7 +34,7 @@ public class ArrowDmg extends Module {
 
 
     public ArrowDmg() {
-        super(MeteorRejectsAddon.CATEGORY, "arrow-damage", "Massively increases arrow damage, but reduces accuracy and consume more hunger. Does not work with crossbows and is patched on Paper servers.");
+        super(RejectsCategories.COMBAT, "arrow-damage", "Massively increases arrow damage, but reduces accuracy and consume more hunger. Does not work with crossbows and is patched on Paper servers.");
     }
 
     @EventHandler

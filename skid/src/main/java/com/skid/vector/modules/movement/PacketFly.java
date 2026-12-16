@@ -1,5 +1,7 @@
 package com.skid.vector.modules.movement;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.entity.player.PlayerMoveEvent;
 import meteordevelopment.meteorclient.events.packets.PacketEvent;
 import meteordevelopment.meteorclient.events.world.CollisionShapeEvent;
@@ -393,7 +395,7 @@ public class PacketFly extends Module {
     // Constructor
 
     public PacketFly() {
-        super(Categories.Movement, "vector-packet-fly", "Bypasses the servers anti-cheat to allow you to fly.");
+        super(Skid.MOVEMENT, "vector-packet-fly", "Bypasses the servers anti-cheat to allow you to fly.");
     }
 
     // Activation

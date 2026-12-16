@@ -37,7 +37,7 @@ public class Boost extends Module {
     private int timer = 0;
 
     public Boost() {
-        super(MeteorRejectsAddon.CATEGORY, "boost", "Works like a dash move.");
+        super(RejectsCategories.MOVEMENT, "boost", "Works like a dash move.");
     }
 
     @Override

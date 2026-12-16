@@ -88,7 +88,7 @@ public class CoordLogger extends Module {
     );
     
     public CoordLogger() {
-        super(MeteorRejectsAddon.CATEGORY,"coord-logger", "Logs coordinates of various events. Might not work on Spigot/Paper servers.");
+        super(RejectsCategories.MISC,"coord-logger", "Logs coordinates of various events. Might not work on Spigot/Paper servers.");
     }
 
     @EventHandler

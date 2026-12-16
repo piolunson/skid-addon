@@ -60,7 +60,7 @@ public class LawnBot extends Module {
     private int tickCounter = 0;
 
     public LawnBot() {
-        super(MeteorRejectsAddon.CATEGORY, "lawnbot", "Replace a variety of dirt-type blocks with grass");
+        super(RejectsCategories.WORLD, "lawnbot", "Replace a variety of dirt-type blocks with grass");
     }
 
     @EventHandler

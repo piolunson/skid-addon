@@ -1,5 +1,7 @@
 package com.skid.vector.modules.movement;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.entity.player.PlayerMoveEvent;
 import meteordevelopment.meteorclient.events.packets.PacketEvent;
 import meteordevelopment.meteorclient.events.world.CollisionShapeEvent;
@@ -470,7 +472,7 @@ public class RubberbandFly extends Module {
     private List<TeleportConfirmC2SPacket> tpPackets;
 
     public RubberbandFly() {
-        super(Categories.Movement, "rubberband-fly", "Fly with rubberbanding.");
+        super(Skid.MOVEMENT, "rubberband-fly", "Fly with rubberbanding.");
     }
 
     @Override

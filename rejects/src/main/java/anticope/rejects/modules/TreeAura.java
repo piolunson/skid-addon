@@ -43,7 +43,7 @@ public class TreeAura extends Module {
 
 
     public TreeAura() { // CopeTypes
-        super(MeteorRejectsAddon.CATEGORY, "tree-aura", "Plants trees around you");
+        super(RejectsCategories.WORLD, "tree-aura", "Plants trees around you");
     }
 
     @Override

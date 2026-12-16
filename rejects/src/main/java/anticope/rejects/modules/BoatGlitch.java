@@ -40,7 +40,7 @@ public class BoatGlitch extends Module {
     private boolean boatPhaseEnabled;
 
     public BoatGlitch() {
-        super(MeteorRejectsAddon.CATEGORY, "boat-glitch", "Glitches your boat into the block beneath you.  Dismount to trigger.");
+        super(RejectsCategories.MOVEMENT, "boat-glitch", "Glitches your boat into the block beneath you.  Dismount to trigger.");
     }
 
     @Override

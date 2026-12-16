@@ -1,5 +1,7 @@
 package com.skid.vector.modules.player;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.packets.InventoryEvent;
 import meteordevelopment.meteorclient.events.world.TickEvent;
 import meteordevelopment.meteorclient.settings.*;
@@ -114,7 +116,7 @@ public class AutoSteal extends Module {
     private boolean invOpened;
 
     public AutoSteal() {
-        super(Categories.Misc, "auto-steal", "Automatically steals from gui screens.");
+        super(Skid.MISC, "auto-steal", "Automatically steals from gui screens.");
     }
 
     @Override

@@ -59,7 +59,7 @@ public class ExtraElytra extends Module {
     }
 
     public ExtraElytra() {
-        super(MeteorRejectsAddon.CATEGORY, "extra-elytra", "Easier elytra");
+        super(RejectsCategories.MOVEMENT, "extra-elytra", "Easier elytra");
     }
 
     @EventHandler

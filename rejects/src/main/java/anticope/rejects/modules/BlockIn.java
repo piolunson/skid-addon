@@ -62,7 +62,7 @@ public class BlockIn extends Module {
     private double sY;
     
     public BlockIn() {
-        super(MeteorRejectsAddon.CATEGORY, "block-in", "Block yourself in using any block.");
+        super(RejectsCategories.COMBAT, "block-in", "Block yourself in using any block.");
     }
     
     @Override

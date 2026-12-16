@@ -1,5 +1,7 @@
 package com.skid.vector.modules.movement;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.entity.player.PlayerMoveEvent;
 import meteordevelopment.meteorclient.events.packets.PacketEvent;
 import meteordevelopment.meteorclient.events.world.TickEvent;
@@ -22,7 +24,7 @@ import java.util.*;
 
 public class PacketFlyOld extends Module {
     public PacketFlyOld() {
-        super(Categories.Movement, "packet-fly-old", "Flies with packets.");
+        super(Skid.MOVEMENT, "packet-fly-old", "Flies with packets.");
     }
 
     private final SettingGroup sgGeneral = settings.getDefaultGroup();

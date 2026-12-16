@@ -98,7 +98,7 @@ public class AutoTNT extends Module {
     private int igniteTick = 0;
 
     public AutoTNT() {
-        super(MeteorRejectsAddon.CATEGORY, "auto-tnt", "Ignites tnt automatically. Good for griefing.");
+        super(RejectsCategories.WORLD, "auto-tnt", "Ignites tnt automatically. Good for griefing.");
     }
 
     @Override

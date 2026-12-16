@@ -87,7 +87,7 @@ public class ChestAura extends Module {
     private int timer = 0;
 
     public ChestAura() {
-        super(MeteorRejectsAddon.CATEGORY, "chest-aura", "Automatically open chests in radius");
+        super(RejectsCategories.WORLD, "chest-aura", "Automatically open chests in radius");
     }
 
     @Override

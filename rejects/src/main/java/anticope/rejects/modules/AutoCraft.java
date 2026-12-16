@@ -53,7 +53,7 @@ public class AutoCraft extends Module {
     );
 
     public AutoCraft() {
-        super(MeteorRejectsAddon.CATEGORY, "auto-craft", "Automatically crafts items.");
+        super(RejectsCategories.MISC, "auto-craft", "Automatically crafts items.");
     }
     
     @EventHandler

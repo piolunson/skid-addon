@@ -1,5 +1,7 @@
 package com.skid.vector.modules.misc;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.settings.BoolSetting;
 import meteordevelopment.meteorclient.settings.Setting;
 import meteordevelopment.meteorclient.settings.SettingGroup;
@@ -28,7 +30,7 @@ public class AntiScreen extends Module {
     // Constructor
 
     public AntiScreen() {
-        super(Categories.Misc, "anti-screen", "Removes certain screens in the game.");
+        super(Skid.MISC, "anti-screen", "Removes certain screens in the game.");
     }
 
     // Getter

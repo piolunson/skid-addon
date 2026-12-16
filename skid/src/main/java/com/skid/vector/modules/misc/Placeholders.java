@@ -1,5 +1,7 @@
 package com.skid.vector.modules.misc;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.packets.PacketEvent;
 import meteordevelopment.meteorclient.gui.GuiTheme;
 import meteordevelopment.meteorclient.gui.widgets.WWidget;
@@ -26,7 +28,7 @@ public class Placeholders extends Module {
     private boolean cancel;
 
     public Placeholders() {
-        super(Categories.Misc, "placeholders", "Replaces chat messages with your own custom placeholders.");
+        super(Skid.MISC, "placeholders", "Replaces chat messages with your own custom placeholders.");
     }
 
     @Override

@@ -1,5 +1,7 @@
 package com.skid.vector.modules.movement;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.world.TickEvent;
 import meteordevelopment.meteorclient.settings.*;
 import meteordevelopment.meteorclient.systems.modules.Categories;
@@ -72,7 +74,7 @@ public class SmartSprint extends Module {
     // Constructor
 
     public SmartSprint() {
-        super(Categories.Movement, "smart-sprint", "Automatically sprints.");
+        super(Skid.MOVEMENT, "smart-sprint", "Automatically sprints.");
     }
 
     // Overrides

@@ -97,7 +97,7 @@ public class NewChunks extends Module {
 	private final Executor taskExecutor = Executors.newSingleThreadExecutor();
 
     public NewChunks() {
-        super(MeteorRejectsAddon.CATEGORY,"new-chunks", "Detects completely new chunks using certain traits of them");
+        super(RejectsCategories.VISUAL,"new-chunks", "Detects completely new chunks using certain traits of them");
     }
 
 	@Override

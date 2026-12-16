@@ -1,5 +1,7 @@
 package com.skid.vector.modules.player;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.meteor.MouseScrollEvent;
 import meteordevelopment.meteorclient.events.world.TickEvent;
 import meteordevelopment.meteorclient.mixininterface.IClientPlayerInteractionManager;
@@ -11,7 +13,7 @@ public class InventoryScroll extends Module {
     private boolean open;
 
     public InventoryScroll() {
-        super(Categories.Misc, "inventory-scroll", "Allows you to scroll in your hotbar while having a screen opened.");
+        super(Skid.MISC, "inventory-scroll", "Allows you to scroll in your hotbar while having a screen opened.");
     }
 
     @Override

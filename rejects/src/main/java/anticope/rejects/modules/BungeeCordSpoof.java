@@ -47,7 +47,7 @@ public class BungeeCordSpoof extends Module {
     );
 
     public BungeeCordSpoof() {
-        super(MeteorRejectsAddon.CATEGORY, "bungeeCord-spoof", "Let you join BungeeCord servers, useful when bypassing proxies.");
+        super(RejectsCategories.MISC, "bungeeCord-spoof", "Let you join BungeeCord servers, useful when bypassing proxies.");
         runInMainMenu = true;
     }
 

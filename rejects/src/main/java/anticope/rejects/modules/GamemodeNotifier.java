@@ -21,7 +21,7 @@ public class GamemodeNotifier extends Module {
     );
 
     public GamemodeNotifier() {
-        super(MeteorRejectsAddon.CATEGORY, "gamemode-notifier", "Notifies user a player's gamemode was changed.");
+        super(RejectsCategories.MISC, "gamemode-notifier", "Notifies user a player's gamemode was changed.");
     }
 
     @EventHandler

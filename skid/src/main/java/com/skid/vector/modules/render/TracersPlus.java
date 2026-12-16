@@ -1,5 +1,7 @@
 package com.skid.vector.modules.render;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.render.Render2DEvent;
 import meteordevelopment.meteorclient.events.render.Render3DEvent;
 import meteordevelopment.meteorclient.renderer.Renderer2D;
@@ -210,7 +212,7 @@ public class TracersPlus extends Module {
     private Instant initTimer = Instant.now();
 
     public TracersPlus() {
-        super(Categories.Render, "tracers-plus", "Displays tracer lines to specified entities.");
+        super(Skid.VISUAL, "tracers-plus", "Displays tracer lines to specified entities.");
     }
 
     private boolean shouldBeIgnored(Entity entity) {

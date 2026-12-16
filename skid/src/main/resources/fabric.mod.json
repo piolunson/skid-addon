@@ -5,14 +5,7 @@
   "name": "#1 skid by piolunson",
   "description": "All-in-one Meteor Client addon: Skid (ex-Genyo) + Vector + Meteor Rejects + Book Dupe.",
   "authors": [
-    "piolunson",
-    "wuritz",
-    "Barnika18",
-    "Awakeyv",
-    "cally72jhb",
-    "Cloudburst",
-    "StormyBytes",
-    "AntiCope"
+    "piolunson"
   ],
   "contact": {
     "homepage": "https://github.com/piolunson/skid-addon",

@@ -93,7 +93,7 @@ public class Lavacast extends Module {
     private Stage stage = Stage.None;
 
     public Lavacast() {
-        super(MeteorRejectsAddon.CATEGORY, "lavacast", "Automatically Lavacasts");
+        super(RejectsCategories.WORLD, "lavacast", "Automatically Lavacasts");
     }
 
     @Override

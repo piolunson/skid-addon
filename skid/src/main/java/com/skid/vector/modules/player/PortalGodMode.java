@@ -1,5 +1,7 @@
 package com.skid.vector.modules.player;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.packets.PacketEvent;
 import meteordevelopment.meteorclient.systems.modules.Categories;
 import meteordevelopment.meteorclient.systems.modules.Module;
@@ -15,7 +17,7 @@ public class PortalGodMode extends Module {
     // Constructor
 
     public PortalGodMode() {
-        super(Categories.Misc, "portal-god-mode", "Makes you invincible after leaving a nether portal.");
+        super(Skid.MISC, "portal-god-mode", "Makes you invincible after leaving a nether portal.");
     }
 
     // Overrides

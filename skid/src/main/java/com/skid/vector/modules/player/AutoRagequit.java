@@ -1,5 +1,7 @@
 package com.skid.vector.modules.player;
 
+import com.skid.Skid;
+
 import com.skid.vector.utils.Utils;
 import meteordevelopment.meteorclient.events.world.TickEvent;
 import meteordevelopment.meteorclient.settings.*;
@@ -73,7 +75,7 @@ public class AutoRagequit extends Module {
     // Constructor
 
     public AutoRagequit() {
-        super(Categories.Misc, "auto-ragequit", "Rages the moment you loose.");
+        super(Skid.MISC, "auto-ragequit", "Rages the moment you loose.");
     }
 
     // Tick Event

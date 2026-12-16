@@ -1,5 +1,7 @@
 package com.skid.vector.modules.player;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.world.TickEvent;
 import meteordevelopment.meteorclient.settings.IntSetting;
 import meteordevelopment.meteorclient.settings.ItemListSetting;
@@ -46,7 +48,7 @@ public class ItemRelease extends Module {
     // Constructor
 
     public ItemRelease() {
-        super(Categories.Misc, "item-release", "Releases certain usable items after a set delay.");
+        super(Skid.MISC, "item-release", "Releases certain usable items after a set delay.");
     }
 
     // Listeners

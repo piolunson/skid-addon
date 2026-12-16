@@ -74,7 +74,7 @@ public class OreSim extends Module {
 
 
     public OreSim() {
-        super(MeteorRejectsAddon.CATEGORY, "ore-sim", "Xray on crack.");
+        super(RejectsCategories.VISUAL, "ore-sim", "Xray on crack.");
         SettingGroup sgOres = settings.createGroup("Ores");
         Ore.oreSettings.forEach(sgOres::add);
     }

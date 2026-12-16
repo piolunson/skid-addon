@@ -47,7 +47,7 @@ public class CustomPackets extends Module {
     );
 
     public CustomPackets() {
-        super(MeteorRejectsAddon.CATEGORY, "custom-packets", "Handles different non-vanilla protocols.");
+        super(RejectsCategories.MISC, "custom-packets", "Handles different non-vanilla protocols.");
     }
 
     @EventHandler

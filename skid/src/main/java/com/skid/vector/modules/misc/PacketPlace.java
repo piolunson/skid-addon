@@ -1,5 +1,7 @@
 package com.skid.vector.modules.misc;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.entity.player.InteractBlockEvent;
 import meteordevelopment.meteorclient.settings.BoolSetting;
 import meteordevelopment.meteorclient.settings.ModuleListSetting;
@@ -55,7 +57,7 @@ public class PacketPlace extends Module {
     // Constructor
 
     public PacketPlace() {
-        super(Categories.Misc, "packet-place", "Place blocks with packets to prevent desync from the server.");
+        super(Skid.WORLD, "packet-place", "Place blocks with packets to prevent desync from the server.");
     }
 
     // Listeners

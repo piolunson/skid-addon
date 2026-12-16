@@ -1,5 +1,7 @@
 package com.skid.vector.modules.movement;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.entity.player.PlayerMoveEvent;
 import meteordevelopment.meteorclient.events.world.TickEvent;
 import meteordevelopment.meteorclient.settings.*;
@@ -38,7 +40,7 @@ public class TickShift extends Module {
     );
 
     public TickShift() {
-        super(Categories.Movement, "tick-shift", "Stores packets when standing still and uses them when you start moving.");
+        super(Skid.MOVEMENT, "tick-shift", "Stores packets when standing still and uses them when you start moving.");
     }
 
     public int unSent = 0;

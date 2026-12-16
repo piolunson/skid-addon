@@ -67,7 +67,7 @@ public class Rendering extends Module {
     private PostChain shader = null;
 
     public Rendering() {
-        super(MeteorRejectsAddon.CATEGORY, "rendering", "Various Render Tweaks");
+        super(RejectsCategories.VISUAL, "rendering", "Various Render Tweaks");
     }
 
     @Override

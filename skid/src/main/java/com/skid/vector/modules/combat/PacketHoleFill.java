@@ -1,5 +1,7 @@
 package com.skid.vector.modules.combat;
 
+import com.skid.Skid;
+
 import com.skid.vector.utils.Utils;
 import meteordevelopment.meteorclient.events.render.Render3DEvent;
 import meteordevelopment.meteorclient.events.world.TickEvent;
@@ -427,7 +429,7 @@ public class PacketHoleFill extends Module {
     // Constructor
 
     public PacketHoleFill() {
-        super(Categories.Combat, "packet-hole-fill", "Fills safe holes with obsidian using packets.");
+        super(Skid.COMBAT, "packet-hole-fill", "Fills safe holes with obsidian using packets.");
     }
 
     // Overrides

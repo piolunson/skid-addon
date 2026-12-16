@@ -95,7 +95,7 @@ public class AimAssist extends Module {
     private Entity target;
 
     public AimAssist() {
-        super(MeteorRejectsAddon.CATEGORY, "aim-assist", "Automatically aims at entities.");
+        super(RejectsCategories.COMBAT, "aim-assist", "Automatically aims at entities.");
     }
 
     @EventHandler

@@ -1,5 +1,7 @@
 package com.skid.vector.modules.movement;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.entity.EntityMoveEvent;
 import meteordevelopment.meteorclient.events.world.CollisionShapeEvent;
 import meteordevelopment.meteorclient.mixininterface.IVec3d;
@@ -47,7 +49,7 @@ public class EntityPhase extends Module {
     // Constructor
 
     public EntityPhase() {
-        super(Categories.Movement, "entity-phase", "Allows you to phase with any entity.");
+        super(Skid.MOVEMENT, "entity-phase", "Allows you to phase with any entity.");
     }
 
     // Collision Shape Event

@@ -23,7 +23,7 @@ public class Jetpack extends Module {
     );
 
     public Jetpack() {
-        super(MeteorRejectsAddon.CATEGORY, "jetpack", "Flies as if using a jetpack.");
+        super(RejectsCategories.MOVEMENT, "jetpack", "Flies as if using a jetpack.");
     }
 
     @EventHandler

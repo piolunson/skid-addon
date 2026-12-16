@@ -1,5 +1,7 @@
 package com.skid.vector.modules.player;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.packets.PacketEvent;
 import meteordevelopment.meteorclient.events.world.TickEvent;
 import meteordevelopment.meteorclient.settings.BoolSetting;
@@ -33,7 +35,7 @@ public class NoSwing extends Module {
     // Constructor
 
     public NoSwing() {
-        super(Categories.Misc, "vector-no-swing", "Removes the hand swing animation client-side.");
+        super(Skid.VISUAL, "vector-no-swing", "Removes the hand swing animation client-side.");
     }
 
     // Receive Packet Event

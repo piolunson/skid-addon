@@ -26,7 +26,7 @@ public class AntiSpawnpoint extends Module {
     );
 
     public AntiSpawnpoint() {
-        super(MeteorRejectsAddon.CATEGORY, "anti-spawnpoint", "Protects the player from losing the respawn point.");
+        super(RejectsCategories.MISC, "anti-spawnpoint", "Protects the player from losing the respawn point.");
     }
 
     @EventHandler

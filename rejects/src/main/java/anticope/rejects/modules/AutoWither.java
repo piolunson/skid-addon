@@ -116,7 +116,7 @@ public class AutoWither extends Module {
     private int witherTicksWaited, blockTicksWaited;
     
     public AutoWither() {
-        super(MeteorRejectsAddon.CATEGORY, "auto-wither", "Automatically builds withers.");
+        super(RejectsCategories.WORLD, "auto-wither", "Automatically builds withers.");
     }
     
     @Override

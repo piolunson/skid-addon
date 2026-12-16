@@ -9,7 +9,7 @@ import meteordevelopment.meteorclient.systems.modules.Module;
 public class NoJumpDelay extends Module {
 
     public NoJumpDelay() {
-        super(MeteorRejectsAddon.CATEGORY, "no-jump-delay", "NoJumpDelay.");
+        super(RejectsCategories.MOVEMENT, "no-jump-delay", "NoJumpDelay.");
     }
 
     @EventHandler

@@ -121,10 +121,7 @@ def main():
     }
     mixins = core_fmj.get("mixins", []) + rejects_fmj.get("mixins", [])
 
-    authors = []
-    for a in ["piolunson", "wuritz", "Barnika18", "Awakeyv", "cally72jhb", "Cloudburst", "StormyBytes", "AntiCope"]:
-        if a not in authors:
-            authors.append(a)
+    authors = ["piolunson"]
 
     fmj = {
         "schemaVersion": 1,

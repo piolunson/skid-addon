@@ -99,7 +99,7 @@ public class Confuse extends Module {
     Entity target = null;
 
     public Confuse() {
-        super(MeteorRejectsAddon.CATEGORY, "confuse", "Makes your enemies shit themselves");
+        super(RejectsCategories.COMBAT, "confuse", "Makes your enemies shit themselves");
     }
 
     @Override

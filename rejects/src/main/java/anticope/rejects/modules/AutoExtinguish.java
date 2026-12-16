@@ -86,7 +86,7 @@ public class AutoExtinguish extends Module {
     private static final MobEffect FIRE_RESISTANCE = BuiltInRegistries.MOB_EFFECT.getValue(Identifier.parse("fire_resistance"));
 
     public AutoExtinguish() {
-        super(MeteorRejectsAddon.CATEGORY, "auto-extinguish", "Automatically extinguishes fire around you");
+        super(RejectsCategories.WORLD, "auto-extinguish", "Automatically extinguishes fire around you");
     }
 
     @EventHandler

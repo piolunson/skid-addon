@@ -1,5 +1,7 @@
 package com.skid.vector.modules.misc;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.world.CollisionShapeEvent;
 import meteordevelopment.meteorclient.settings.*;
 import meteordevelopment.meteorclient.systems.modules.Categories;
@@ -40,7 +42,7 @@ public class NoCollision extends Module {
     // Constructor
 
     public NoCollision() {
-        super(Categories.Misc, "no-collision", "Removes block and world border collision client-side.");
+        super(Skid.MOVEMENT, "no-collision", "Removes block and world border collision client-side.");
     }
 
     // Canceling Collision

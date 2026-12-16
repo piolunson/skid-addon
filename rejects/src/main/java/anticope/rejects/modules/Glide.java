@@ -44,7 +44,7 @@ public class Glide extends Module {
     );
 
     public Glide() {
-        super(MeteorRejectsAddon.CATEGORY, "glide", "Yeehaw!");
+        super(RejectsCategories.MOVEMENT, "glide", "Yeehaw!");
     }
 
     @EventHandler

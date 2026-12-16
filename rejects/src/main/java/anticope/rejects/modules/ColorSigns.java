@@ -33,7 +33,7 @@ public class ColorSigns extends Module {
     );
 
     public ColorSigns() {
-        super(MeteorRejectsAddon.CATEGORY, "color-signs", "Allows you to use colors on signs on NON-PAPER servers (use \"&\" for color symbols)");
+        super(RejectsCategories.MISC, "color-signs", "Allows you to use colors on signs on NON-PAPER servers (use \"&\" for color symbols)");
     }
 
     @EventHandler

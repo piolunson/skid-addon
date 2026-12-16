@@ -19,7 +19,7 @@ public class DebugRender extends Module {
     private final Map<Setting<Boolean>, DebugRenderer.SimpleDebugRenderer> renderers = new HashMap<>();
 
     public DebugRender() {
-        super(MeteorRejectsAddon.CATEGORY, "debug-renders", "Render useful debug information.");
+        super(RejectsCategories.VISUAL, "debug-renders", "Render useful debug information.");
 
         BrainDebugRenderer brainRenderer = new BrainDebugRenderer(mc);
 

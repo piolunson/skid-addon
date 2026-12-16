@@ -23,7 +23,7 @@ public class GhostMode extends Module {
     );
 
     public GhostMode() {
-        super(MeteorRejectsAddon.CATEGORY, "ghost-mode", "Allows you to keep playing after you die. Works on Forge, Fabric and Vanilla servers.");
+        super(RejectsCategories.MISC, "ghost-mode", "Allows you to keep playing after you die. Works on Forge, Fabric and Vanilla servers.");
     }
 
     private boolean active = false;

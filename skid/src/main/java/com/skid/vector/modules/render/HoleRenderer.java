@@ -1,5 +1,7 @@
 package com.skid.vector.modules.render;
 
+import com.skid.Skid;
+
 import com.skid.vector.utils.Utils;
 import meteordevelopment.meteorclient.events.render.Render3DEvent;
 import meteordevelopment.meteorclient.events.world.TickEvent;
@@ -269,7 +271,7 @@ public class HoleRenderer extends Module {
     // Constructor
 
     public HoleRenderer() {
-        super(Categories.Misc, "hole-renderer", "Renders close safe-holes.");
+        super(Skid.VISUAL, "hole-renderer", "Renders close safe-holes.");
     }
 
     // Variables

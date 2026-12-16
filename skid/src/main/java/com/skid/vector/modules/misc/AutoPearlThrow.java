@@ -1,5 +1,7 @@
 package com.skid.vector.modules.misc;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.render.Render3DEvent;
 import meteordevelopment.meteorclient.renderer.ShapeMode;
 import meteordevelopment.meteorclient.settings.*;
@@ -194,7 +196,7 @@ public class AutoPearlThrow extends Module {
     // Constructor
 
     public AutoPearlThrow() {
-        super(Categories.Misc, "auto-pearl-throw", "Automatically throws enderpearls at certain blocks.");
+        super(Skid.MOVEMENT, "auto-pearl-throw", "Automatically throws enderpearls at certain blocks.");
     }
 
     // Variables

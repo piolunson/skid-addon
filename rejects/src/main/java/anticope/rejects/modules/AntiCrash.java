@@ -24,7 +24,7 @@ public class AntiCrash extends Module {
     );
 
     public AntiCrash() {
-        super(MeteorRejectsAddon.CATEGORY, "anti-crash", "Attempts to cancel packets that may crash the client.");
+        super(RejectsCategories.MISC, "anti-crash", "Attempts to cancel packets that may crash the client.");
     }
 
     @EventHandler

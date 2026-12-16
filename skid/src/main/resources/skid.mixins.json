@@ -45,6 +45,7 @@
     "entity.player.MixinPlayerEntity",
     "game.MixinMinecraftClient",
     "meteor.MixinBetterTab",
+    "meteor.MixinTitleScreenCredits",
     "meteor.MixinWWidget",
     "network.MixinDecoderHandler",
     "network.MixinServerPlayerEntity",

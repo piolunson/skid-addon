@@ -1,5 +1,7 @@
 package com.skid.vector.modules.player;
 
+import com.skid.Skid;
+
 import com.skid.vector.utils.Utils;
 import meteordevelopment.meteorclient.events.world.TickEvent;
 import meteordevelopment.meteorclient.settings.*;
@@ -55,7 +57,7 @@ public class ItemFramePlacer extends Module {
     // Constructor
 
     public ItemFramePlacer() {
-        super(Categories.Player, "item-frame-placer", "Places items into item-frames.");
+        super(Skid.MISC, "item-frame-placer", "Places items into item-frames.");
     }
 
     // Overrides

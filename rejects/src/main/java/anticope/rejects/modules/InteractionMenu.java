@@ -83,7 +83,7 @@ public class InteractionMenu extends Module {
     );
 
     public InteractionMenu() {
-        super(MeteorRejectsAddon.CATEGORY, "interaction-menu", "An interaction screen when looking at an entity.");
+        super(RejectsCategories.MISC, "interaction-menu", "An interaction screen when looking at an entity.");
         MeteorStarscript.ss.set("entity", () -> wrap(InteractionScreen.interactionMenuEntity));
     }
 

@@ -52,7 +52,7 @@ public class ChatBot extends Module {
     );
 
     public ChatBot() {
-        super(MeteorRejectsAddon.CATEGORY, "chat-bot", "Bot which automatically responds to chat messages.");
+        super(RejectsCategories.MISC, "chat-bot", "Bot which automatically responds to chat messages.");
     }
 
     @EventHandler

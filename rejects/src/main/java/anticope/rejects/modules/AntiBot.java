@@ -60,7 +60,7 @@ public class AntiBot extends Module {
     );
 
     public AntiBot() {
-        super(MeteorRejectsAddon.CATEGORY, "anti-bot", "Detects and removes bots.");
+        super(RejectsCategories.COMBAT, "anti-bot", "Detects and removes bots.");
     }
 
     @EventHandler

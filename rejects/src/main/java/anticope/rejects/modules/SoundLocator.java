@@ -87,7 +87,7 @@ public class SoundLocator extends Module {
     );
 
     public SoundLocator() {
-        super(MeteorRejectsAddon.CATEGORY, "sound-locator", "Prints locations of sound events.");
+        super(RejectsCategories.MISC, "sound-locator", "Prints locations of sound events.");
     }
 
     private List<Vec3> renderPos = new ArrayList<Vec3>();

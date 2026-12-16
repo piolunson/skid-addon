@@ -43,7 +43,7 @@ public class FullFlight extends Module {
     );
 
     public FullFlight() {
-        super(MeteorRejectsAddon.CATEGORY, "fullflight", "FullFlight.");
+        super(RejectsCategories.MOVEMENT, "fullflight", "FullFlight.");
     }
 
     private double calculateGround() {

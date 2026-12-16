@@ -76,7 +76,7 @@ public class BoatPhase extends Module {
     private AbstractBoat boat = null;
 
     public BoatPhase() {
-        super(MeteorRejectsAddon.CATEGORY, "boat-phase", "Phase through blocks using a boat.");
+        super(RejectsCategories.MOVEMENT, "boat-phase", "Phase through blocks using a boat.");
     }
 
     @Override

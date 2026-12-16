@@ -1,5 +1,7 @@
 package com.skid.vector.modules.render;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.render.Render3DEvent;
 import meteordevelopment.meteorclient.settings.BoolSetting;
 import meteordevelopment.meteorclient.settings.ColorSetting;
@@ -48,7 +50,7 @@ public class SkeletonESP extends Module {
     // Constructor
 
     public SkeletonESP() {
-        super(Categories.Misc, "vector-skeleton-esp", "Renders the skeleton of players.");
+        super(Skid.VISUAL, "vector-skeleton-esp", "Renders the skeleton of players.");
     }
 
     // Overrides

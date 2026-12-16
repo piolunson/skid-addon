@@ -1,5 +1,7 @@
 package com.skid.vector.modules.movement;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.events.packets.PacketEvent;
 import meteordevelopment.meteorclient.events.world.CollisionShapeEvent;
 import meteordevelopment.meteorclient.events.world.TickEvent;
@@ -125,7 +127,7 @@ public class Fly extends Module {
     // Constructor
 
     public Fly() {
-        super(Categories.Movement, "fly", "Allows you to fly in survival.");
+        super(Skid.MOVEMENT, "fly", "Allows you to fly in survival.");
     }
 
     // Overrides

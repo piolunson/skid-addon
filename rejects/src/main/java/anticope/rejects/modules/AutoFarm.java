@@ -144,7 +144,7 @@ public class AutoFarm extends Module {
     int actions = 0;
 
     public AutoFarm() {
-        super(MeteorRejectsAddon.CATEGORY, "auto-farm", "All-in-one farm utility.");
+        super(RejectsCategories.WORLD, "auto-farm", "All-in-one farm utility.");
     }
 
     @Override

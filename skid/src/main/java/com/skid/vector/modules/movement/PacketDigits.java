@@ -1,5 +1,7 @@
 package com.skid.vector.modules.movement;
 
+import com.skid.Skid;
+
 import meteordevelopment.meteorclient.settings.BoolSetting;
 import meteordevelopment.meteorclient.settings.IntSetting;
 import meteordevelopment.meteorclient.settings.Setting;
@@ -37,7 +39,7 @@ public class PacketDigits extends Module {
     // Constructor
 
     public PacketDigits() {
-        super(Categories.Movement, "packet-digits", "Removes digits from your movement packets to make them smaller.");
+        super(Skid.MOVEMENT, "packet-digits", "Removes digits from your movement packets to make them smaller.");
     }
 
     // Getter

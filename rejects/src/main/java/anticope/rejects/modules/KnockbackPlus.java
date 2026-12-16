@@ -29,7 +29,7 @@ public class KnockbackPlus extends Module {
     );
 
     public KnockbackPlus() {
-        super(MeteorRejectsAddon.CATEGORY, "knockback-plus", "Performs more KB when you hit your target.");
+        super(RejectsCategories.COMBAT, "knockback-plus", "Performs more KB when you hit your target.");
     }
 
     @EventHandler

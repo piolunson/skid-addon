@@ -1,5 +1,7 @@
 package com.skid.vector.modules.misc;
 
+import com.skid.Skid;
+
 import it.unimi.dsi.fastutil.objects.Object2LongMap;
 import it.unimi.dsi.fastutil.objects.Object2LongOpenHashMap;
 import meteordevelopment.meteorclient.events.packets.PacketEvent;
@@ -36,7 +38,7 @@ public class PingSpoof extends Module {
     // Constructor
 
     public PingSpoof() {
-        super(Categories.Misc, "ping-spoof", "Modify your ping.");
+        super(Skid.MISC, "ping-spoof", "Modify your ping.");
     }
 
     // Overrides
