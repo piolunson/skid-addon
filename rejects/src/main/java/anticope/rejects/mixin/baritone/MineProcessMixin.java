@@ -36,7 +36,7 @@ public class MineProcessMixin {
         ci.cancel();
     }
 
-    @Redirect(method = "prune(Lbaritone/pathing/movement/CalculationContext;Ljava/util/List;Lbaritone/api/utils/BlockOptionalMetaLookup;ILjava/util/List;Ljava/util/List;)Ljava/util/List;",
+    @Redirect(method = "lambda$prune$10(Lbaritone/pathing/movement/CalculationContext;Lbaritone/api/utils/BlockOptionalMetaLookup;Ljava/util/List;Lnet/minecraft/class_2338;)Z",
             at = @At(value = "INVOKE", target = "Lbaritone/api/utils/BlockOptionalMetaLookup;has(Lnet/minecraft/class_2680;)Z"), remap = false)
     private static boolean onPruneStream(BlockOptionalMetaLookup instance, BlockState blockState) {
         OreSim oreSim = Modules.get().get(OreSim.class);
