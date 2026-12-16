@@ -17,6 +17,7 @@ public class CategoryCustomizerConfig extends System<CategoryCustomizerConfig> {
     }
 
     private final Map<String, Entry> entries = new HashMap<>();
+    private int revision = 0;
 
     public CategoryCustomizerConfig() {
         super("skid-category-customizer");
@@ -46,20 +47,36 @@ public class CategoryCustomizerConfig extends System<CategoryCustomizerConfig> {
         return entry == null ? 0 : entry.size;
     }
 
+    public int revision() {
+        return revision;
+    }
+
     public void setVisible(String categoryName, boolean visible) {
-        entry(categoryName).visible = visible;
+        Entry entry = entry(categoryName);
+        if (entry.visible == visible) return;
+        entry.visible = visible;
+        revision++;
     }
 
     public void setCustomName(String categoryName, String customName) {
-        entry(categoryName).customName = customName == null ? "" : customName;
+        String value = customName == null ? "" : customName;
+        Entry entry = entry(categoryName);
+        if (value.equals(entry.customName)) return;
+        entry.customName = value;
+        revision++;
     }
 
     public void setSize(String categoryName, int size) {
-        entry(categoryName).size = Math.max(0, Math.min(MAX_SIZE, size));
+        int value = Math.max(0, Math.min(MAX_SIZE, size));
+        Entry entry = entry(categoryName);
+        if (entry.size == value) return;
+        entry.size = value;
+        revision++;
     }
 
     public void resetAll() {
         entries.clear();
+        revision++;
     }
 
     private Entry entry(String categoryName) {
@@ -89,6 +106,7 @@ public class CategoryCustomizerConfig extends System<CategoryCustomizerConfig> {
     @Override
     public CategoryCustomizerConfig fromTag(NbtCompound tag) {
         entries.clear();
+        revision++;
 
         if (tag.contains("categories")) {
             NbtCompound categories = tag.getCompoundOrEmpty("categories");
