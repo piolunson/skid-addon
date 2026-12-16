@@ -4,6 +4,7 @@ import com.skid.commands.DiscordTurnOffCommand;
 import com.skid.commands.ExportCommand;
 import com.skid.core.Core;
 import com.skid.commands.EnemiesCommand;
+import com.skid.systems.config.CategoryCustomizerConfig;
 import com.skid.systems.config.SkidConfig;
 import com.skid.systems.config.SkidTab;
 import com.skid.systems.hud.*;
@@ -141,6 +142,7 @@ public class Skid extends MeteorAddon {
     private void initSystems() {
         Systems.add(new Enemies());
         Systems.add(new SkidConfig());
+        Systems.add(new CategoryCustomizerConfig());
     }
 
     private void initModules(Modules modules) {
@@ -204,6 +206,7 @@ public class Skid extends MeteorAddon {
         modules.add(new GyattESP());
         modules.add(new AutoAnchor());
         modules.add(new Blinker());
+        modules.add(new SkidCategoryCustomizer());
     }
 
     private void initHUD(Hud hud) {

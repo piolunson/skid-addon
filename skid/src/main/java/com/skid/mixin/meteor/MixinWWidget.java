@@ -2,9 +2,12 @@ package com.skid.mixin.meteor;
 
 import com.skid.managers.Managers;
 import com.skid.core.sound.SoundManager;
+import com.skid.systems.config.CategoryCustomizerConfig;
 import com.skid.systems.config.SkidConfig;
+import meteordevelopment.meteorclient.gui.GuiTheme;
 import meteordevelopment.meteorclient.gui.themes.meteor.widgets.WMeteorModule;
 import meteordevelopment.meteorclient.gui.widgets.WWidget;
+import meteordevelopment.meteorclient.gui.widgets.containers.WWindow;
 import net.minecraft.client.gui.Click;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -18,7 +21,20 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public class MixinWWidget {
 
     @Shadow public boolean mouseOver;
+    @Shadow public double width;
+    @Shadow public GuiTheme theme;
     @Unique private boolean skid_wasOver = false;
+
+    @Inject(method = "calculateSize", at = @At("TAIL"))
+    private void skid$applyCategorySize(CallbackInfo ci) {
+        if (!(((Object) this) instanceof WWindow window) || window.id == null) return;
+
+        CategoryCustomizerConfig config = CategoryCustomizerConfig.get();
+        if (config == null) return;
+
+        int size = config.getSize(window.id);
+        if (size > 0) width = Math.round(theme.scale(size));
+    }
 
     @Inject(method = "mouseMoved", at = @At("TAIL"))
     private void onMouseMoved(double mouseX, double mouseY,
