@@ -55,6 +55,13 @@ public class Einstein extends SkidModule {
         .build()
     );
 
+    private final Setting<Boolean> countdown = sgGeneral.add(new BoolSetting.Builder()
+        .name("Countdown")
+        .description("Show the countdown and close the game if you do not answer in time.")
+        .defaultValue(true)
+        .build()
+    );
+
     // Things
     private final Identifier file = Identifier.of(Skid.MOD_ID, "einstein/einstein.yml");
     private final List<Entry> entries = new ArrayList<>();
@@ -89,7 +96,7 @@ public class Einstein extends SkidModule {
             resetGame();
         }
 
-        if (inGame) { // In-game checks
+        if (inGame && countdown.get()) { // In-game checks
             if (answerTimer.passed(15000)) {
                 endGame(false);
             } else if (answerTimer.getElapsedTime() - ((15 - remainingTime) * 1000L) >= 1000) {
