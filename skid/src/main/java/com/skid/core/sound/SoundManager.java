@@ -1,8 +1,6 @@
 package com.skid.core.sound;
 
 import com.skid.systems.config.SkidConfig;
-import net.minecraft.registry.Registries;
-import net.minecraft.registry.Registry;
 import net.minecraft.sound.SoundEvent;
 import net.minecraft.util.Identifier;
 
@@ -64,16 +62,9 @@ public class SoundManager {
     }
 
     public static void init() {
-        Registry.register(Registries.SOUND_EVENT, VINE_ID, VINE);
-        Registry.register(Registries.SOUND_EVENT, SCREAM_ID, SCREAM);
-        Registry.register(Registries.SOUND_EVENT, VERSTAPPEN_ID, VERSTAPPEN);
-        Registry.register(Registries.SOUND_EVENT, HAMBURGER_ID, HAMBURGER);
-        Registry.register(Registries.SOUND_EVENT, BLACK_ID, BLACK);
-        Registry.register(Registries.SOUND_EVENT, KEYPRESS_ID, KEYPRESS);
-        Registry.register(Registries.SOUND_EVENT, KIWI_ID, KIWI);
-        Registry.register(Registries.SOUND_EVENT, GUI_HOVER_ID, GUI_HOVER);
-        Registry.register(Registries.SOUND_EVENT, GUI_CLICK_LEFT_ID, GUI_CLICK_LEFT);
-        Registry.register(Registries.SOUND_EVENT, GUI_CLICK_RIGHT_ID, GUI_CLICK_RIGHT);
+        // Do not register these SoundEvents in Registries.SOUND_EVENT here: on 1.21.11 the
+        // registry is already frozen when the main entrypoint runs. SoundEvent.of(id) objects
+        // are enough to play the sounds defined in assets/skid/sounds.json on the client.
     }
 
 }
