@@ -2,18 +2,28 @@ package com.skid.systems.config;
 
 import meteordevelopment.meteorclient.systems.System;
 import meteordevelopment.meteorclient.systems.Systems;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NbtCompound;
+import net.minecraft.registry.Registries;
+import net.minecraft.util.Identifier;
 
 import java.util.HashMap;
+import java.util.Locale;
 import java.util.Map;
+import java.util.Optional;
 
 public class CategoryCustomizerConfig extends System<CategoryCustomizerConfig> {
     public static final int MAX_SIZE = 400;
+
+    /** Set while the customizer measures the auto width of a category window. */
+    public static boolean measuringAutoSize = false;
 
     public static class Entry {
         public boolean visible = true;
         public String customName = "";
         public int size = 0;
+        public String icon = "";
     }
 
     private final Map<String, Entry> entries = new HashMap<>();
@@ -47,6 +57,22 @@ public class CategoryCustomizerConfig extends System<CategoryCustomizerConfig> {
         return entry == null ? 0 : entry.size;
     }
 
+    public String getIcon(String categoryName) {
+        Entry entry = entries.get(categoryName);
+        return entry == null || entry.icon == null ? "" : entry.icon;
+    }
+
+    public ItemStack getIconStack(String categoryName, ItemStack fallback) {
+        String id = getIcon(categoryName);
+        if (id.isEmpty()) return fallback;
+
+        Identifier identifier = Identifier.tryParse(id);
+        if (identifier == null) return fallback;
+
+        Optional<Item> item = Registries.ITEM.getOptionalValue(identifier);
+        return item.map(Item::getDefaultStack).orElse(fallback);
+    }
+
     public int revision() {
         return revision;
     }
@@ -74,6 +100,16 @@ public class CategoryCustomizerConfig extends System<CategoryCustomizerConfig> {
         revision++;
     }
 
+    public void setIcon(String categoryName, String icon) {
+        String value = icon == null ? "" : icon.trim().toLowerCase(Locale.ROOT);
+        if (!value.isEmpty() && !value.contains(":")) value = "minecraft:" + value;
+
+        Entry entry = entry(categoryName);
+        if (value.equals(entry.icon)) return;
+        entry.icon = value;
+        revision++;
+    }
+
     public void resetAll() {
         entries.clear();
         revision++;
@@ -90,12 +126,15 @@ public class CategoryCustomizerConfig extends System<CategoryCustomizerConfig> {
 
         for (Map.Entry<String, Entry> mapEntry : entries.entrySet()) {
             Entry entry = mapEntry.getValue();
-            if (entry.visible && (entry.customName == null || entry.customName.isEmpty()) && entry.size == 0) continue;
+            boolean defaultName = entry.customName == null || entry.customName.isEmpty();
+            boolean defaultIcon = entry.icon == null || entry.icon.isEmpty();
+            if (entry.visible && defaultName && entry.size == 0 && defaultIcon) continue;
 
             NbtCompound entryTag = new NbtCompound();
             entryTag.putBoolean("visible", entry.visible);
             entryTag.putString("name", entry.customName == null ? "" : entry.customName);
             entryTag.putInt("size", entry.size);
+            entryTag.putString("icon", entry.icon == null ? "" : entry.icon);
             categories.put(mapEntry.getKey(), entryTag);
         }
 
@@ -117,6 +156,7 @@ public class CategoryCustomizerConfig extends System<CategoryCustomizerConfig> {
                 entry.visible = entryTag.getBoolean("visible", true);
                 entry.customName = entryTag.getString("name", "");
                 entry.size = Math.max(0, Math.min(MAX_SIZE, entryTag.getInt("size", 0)));
+                entry.icon = entryTag.getString("icon", "");
                 entries.put(key, entry);
             }
         }

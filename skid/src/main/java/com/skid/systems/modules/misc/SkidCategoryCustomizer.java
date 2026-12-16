@@ -10,7 +10,7 @@ import meteordevelopment.meteorclient.gui.widgets.pressable.WButton;
 public class SkidCategoryCustomizer extends SkidModule {
 
     public SkidCategoryCustomizer() {
-        super(Skid.MISC, "skid-category-customizer", "Customize every Meteor category: show or hide, custom name and size.");
+        super(Skid.MISC, "skid-category-customizer", "Customize every Meteor category: show or hide, custom name, size and icon.");
     }
 
     @Override

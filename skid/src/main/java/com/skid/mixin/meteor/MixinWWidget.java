@@ -28,6 +28,7 @@ public class MixinWWidget {
     @Inject(method = "calculateSize", at = @At("TAIL"))
     private void skid$applyCategorySize(CallbackInfo ci) {
         if (!(((Object) this) instanceof WWindow window) || window.id == null) return;
+        if (CategoryCustomizerConfig.measuringAutoSize) return;
 
         CategoryCustomizerConfig config = CategoryCustomizerConfig.get();
         if (config == null) return;
