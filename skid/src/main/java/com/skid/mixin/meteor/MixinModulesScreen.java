@@ -2,6 +2,8 @@ package com.skid.mixin.meteor;
 
 import com.skid.systems.config.CategoryCustomizerConfig;
 import meteordevelopment.meteorclient.gui.screens.ModulesScreen;
+import meteordevelopment.meteorclient.gui.utils.Cell;
+import meteordevelopment.meteorclient.gui.widgets.WWidget;
 import meteordevelopment.meteorclient.gui.widgets.containers.WContainer;
 import meteordevelopment.meteorclient.gui.widgets.containers.WWindow;
 import meteordevelopment.meteorclient.systems.modules.Category;
@@ -12,8 +14,8 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
+import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 import java.util.List;
 
@@ -42,15 +44,17 @@ public class MixinModulesScreen {
         return config == null ? name : config.getDisplayName(name);
     }
 
-    @Inject(method = "createCategory", at = @At("RETURN"))
-    private void skid$applyCategoryIcon(WContainer c, Category category, List<Module> moduleList, CallbackInfoReturnable<WWindow> cir) {
-        CategoryCustomizerConfig config = CategoryCustomizerConfig.get();
-        if (config == null || config.getIcon(category.name).isEmpty()) return;
+    @Redirect(method = "createCategory", at = @At(value = "INVOKE",
+        target = "Lmeteordevelopment/meteorclient/gui/widgets/containers/WContainer;add(Lmeteordevelopment/meteorclient/gui/widgets/WWidget;)Lmeteordevelopment/meteorclient/gui/utils/Cell;"))
+    private Cell<WWidget> skid$applyCategoryIcon(WContainer container, WWidget widget) {
+        if (widget instanceof WWindow window && window.id != null) {
+            CategoryCustomizerConfig config = CategoryCustomizerConfig.get();
+            if (config != null && !config.getIcon(window.id).isEmpty()) {
+                ItemStack stack = config.getIconStack(window.id, ItemStack.EMPTY);
+                window.beforeHeaderInit = wContainer -> wContainer.add(window.theme.item(stack)).pad(2);
+            }
+        }
 
-        WWindow window = cir.getReturnValue();
-        if (window == null || window.theme == null) return;
-
-        ItemStack stack = config.getIconStack(category.name, category.icon);
-        window.beforeHeaderInit = wContainer -> wContainer.add(window.theme.item(stack)).pad(2);
+        return container.add(widget);
     }
 }

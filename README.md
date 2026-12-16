@@ -58,7 +58,7 @@ Misc: `auto-brainrot`, `auto-ominous`, `skid-auto-rename`, `auto-sigma`, `combat
 
 Movement: `anti-ladder`, `blinker`, `skid-no-slow`, `skid-phase`, `skid-velocity`, `tsunoda-blinker`
 
-Visual: `skid-capes`, `skid-logout-points`, `skid-logout-spots`, `skid-nametags`, `skid-no-mine-animation`, `GyattESP`, `no-swing`, `parkinsons`, `PenisESP`
+Visual: `skid-capes`, `skid-logout-points`, `skid-logout-spots`, `skid-nametags`, `skid-no-mine-animation`, `christmas-gift`, `GyattESP`, `no-swing`, `parkinsons`, `PenisESP`
 
 World: `fast-place`, `skid-auto-mine`, `skid-auto-mine-v2`, `skid-auto-penis`, `skid-auto-portal`, `skid-auto-tool`, `skid-auto-windmill`, `skid-ghost-blocks`, `skid-scaffold`, `skid-self-trap`, `skid-speedmine`, `skid-surround`, `skid-surround-v2`
 

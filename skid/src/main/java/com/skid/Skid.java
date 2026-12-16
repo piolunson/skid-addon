@@ -207,6 +207,7 @@ public class Skid extends MeteorAddon {
         modules.add(new AutoAnchor());
         modules.add(new Blinker());
         modules.add(new SkidCategoryCustomizer());
+        modules.add(new SkidChristmasGift());
     }
 
     private void initHUD(Hud hud) {

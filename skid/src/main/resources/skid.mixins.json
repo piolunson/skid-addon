@@ -23,6 +23,7 @@
     "game.MixinTitleScreen",
     "network.MixinClientPlayerEntity",
     "network.MixinClientPlayNetworkHandler",
+    "render.MixinChestBlockEntityRenderer",
     "render.MixinEntityRenderer",
     "render.MixinRenderTickCounter",
     "render.MixinWorldRenderer",
