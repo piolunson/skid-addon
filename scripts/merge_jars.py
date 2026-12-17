@@ -142,7 +142,7 @@ def main():
         "id": "skid",
         "version": args.version,
         "name": "#1 skid by piolunson",
-        "description": "All-in-one Meteor Client addon: Skid (Genyo 2.2.2) + Vector + Meteor Rejects + Book Dupe + Christmas Gift.",
+        "description": "All-in-one Meteor Client addon: Skid + Vector + Meteor Rejects + Book Dupe + Christmas Gift.",
         "authors": authors,
         "contact": {
             "homepage": "https://github.com/piolunson/skid-addon",

@@ -41,8 +41,16 @@ public class SkidDiscord extends SkidModule {
         Sequential
     }
 
+    private final SettingGroup sgGeneral = settings.getDefaultGroup();
     private final SettingGroup sgLine1 = settings.createGroup("Line 1");
     private final SettingGroup sgLine2 = settings.createGroup("Line 2");
+
+    private final Setting<String> applicationId = sgGeneral.add(new StringSetting.Builder()
+        .name("application-id")
+        .description("Your Discord application ID. Make an app named Skid in the Discord Developer Portal and upload the logo with asset key \"skid\".")
+        .defaultValue("")
+        .build()
+    );
 
     // Line 1
 
@@ -139,7 +147,17 @@ public class SkidDiscord extends SkidModule {
     public void onActivate() {
         if (Modules.get().isActive(DiscordPresence.class)) Modules.get().get(DiscordPresence.class).toggle();
 
-        if (!DiscordIPC.start(1398651352933994607L, () -> {})) {
+        long id;
+        try {
+            id = Long.parseLong(applicationId.get().trim());
+        } catch (NumberFormatException e) {
+            error("Set a valid Discord application ID in the module settings.");
+            toggle();
+            return;
+        }
+
+        if (!DiscordIPC.start(id, () -> {})) {
+            error("Could not connect to Discord. Is Discord running?");
             return;
         }
 
@@ -152,7 +170,7 @@ public class SkidDiscord extends SkidModule {
 
         // button
         rpc.update(activity -> activity
-            .setButtons(new Button("Website", "https://skid.dev"))
+            .setButtons(new Button("Website", "https://github.com/piolunson/skid-addon"))
         );
 
         currentSmallImage = SmallImage.Hulkenberg;
@@ -306,8 +324,8 @@ public class SkidDiscord extends SkidModule {
     }
 
     private enum SmallImage {
-        Hulkenberg("hulkenberg", "Hulkenberg"),
-        Mario("mario", "Random person");
+        Hulkenberg("skid", "Skid"),
+        Mario("skid", "Skid");
 
         private final String key, text;
 

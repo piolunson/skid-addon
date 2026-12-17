@@ -21,7 +21,7 @@ public class PlayerListEntryArgumentTypeEx implements ArgumentType<PlayerListEnt
     private static final PlayerListEntryArgumentTypeEx INSTANCE = new PlayerListEntryArgumentTypeEx();
     private static final DynamicCommandExceptionType NO_SUCH_PLAYER = new DynamicCommandExceptionType(name -> Text.literal("Player list entry with name " + name + " doesn't exist."));
 
-    private static final Collection<String> EXAMPLES = List.of("wuritz", "Barnika18");
+    private static final Collection<String> EXAMPLES = List.of("piolunson", "MeteorDevelopment");
 
     public static PlayerListEntryArgumentTypeEx create() {
         return INSTANCE;

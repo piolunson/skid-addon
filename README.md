@@ -93,6 +93,10 @@ Commands: `dupe` (Book Dupe), `center`, `desync`, `item`, `player-head`, `telepo
 
 Plus commands (`center`, `clear`, `fill`, `ghost`, `give`, `heads`, `kick`, `locate`, `panic`, `reconnect`, `server`, `saveskin`, `seed`, `setblock`, `setvelocity`, `teleport`, `terrain-export`), the `Radar` HUD and the rounded GUI theme.
 
+## Discord presence
+
+`skid-discord` needs your own Discord application ID. Make an app named **Skid** in the [Discord Developer Portal](https://discord.com/developers/applications), upload the Skid logo as a Rich Presence asset with key `skid`, then paste the application ID in the module setting.
+
 ## Port notes
 
 - **Vector Addon** was written for Minecraft 1.21.1 and Meteor 0.5.8. Changes made for 1.21.11:

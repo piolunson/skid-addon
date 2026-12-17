@@ -3,7 +3,7 @@
   "id": "skid",
   "version": "${version}",
   "name": "#1 skid by piolunson",
-  "description": "All-in-one Meteor Client addon: Skid (ex-Genyo) + Vector + Meteor Rejects + Book Dupe.",
+  "description": "All-in-one Meteor Client addon: Skid + Vector + Meteor Rejects + Book Dupe.",
   "authors": [
     "piolunson"
   ],

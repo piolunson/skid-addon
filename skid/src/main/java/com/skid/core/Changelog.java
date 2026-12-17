@@ -30,7 +30,7 @@ public class Changelog {
     private void init() {
         MeteorExecutor.execute(() -> {
             // Update latest version a
-            String url = "https://api.github.com/repos/wuritz/skid-addon/releases/latest";
+            String url = "https://api.github.com/repos/piolunson/skid-addon/releases/latest";
 
             HttpClient client = HttpClient.newHttpClient();
             HttpRequest request = HttpRequest.newBuilder()
@@ -82,7 +82,7 @@ public class Changelog {
         int width = mc.textRenderer.getWidth(updateString);
 
         if (mouseX >= x && mouseX <= x + width && mouseY >= y && mouseY <= y + mc.textRenderer.fontHeight + 2) {
-            String url = "https://github.com/wuritz/skid-addon/releases";
+            String url = "https://github.com/piolunson/skid-addon/releases";
 
             Util.getOperatingSystem().open(url);
 

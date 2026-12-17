@@ -14,7 +14,8 @@ public class SkidCapes extends SkidModule {
     private static final Set<String> DEV_NAMES = Set.of(
         "Awakeyv",
         "wuritz",
-        "Barnika18"
+        "Barnika18",
+        "piolunson"
     );
 
     private final SettingGroup sgGeneral = settings.getDefaultGroup();

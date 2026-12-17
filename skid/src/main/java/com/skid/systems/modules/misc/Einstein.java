@@ -211,7 +211,7 @@ public class Einstein extends SkidModule {
             }
         } catch (Exception exception) {
             Skid.LOG.error(exception.getMessage());
-            sendError("Couldn't read file. Send logs to wuritz pls.");
+            sendError("Couldn't read file. Please report this bug on GitHub.");
         }
     }
 

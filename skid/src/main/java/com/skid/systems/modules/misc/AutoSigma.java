@@ -102,7 +102,7 @@ public class AutoSigma extends SkidModule {
             sigmas.addAll(resource.getReader().lines().toList());
         } catch (Exception e) {
             Skid.LOG.error(e.getMessage());
-            sendError("Couldn't read file. Send logs to wuritz pls.");
+            sendError("Couldn't read file. Please report this bug on GitHub.");
             sigmaNotFound();
         }
     }
