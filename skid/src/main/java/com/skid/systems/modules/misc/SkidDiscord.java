@@ -48,7 +48,7 @@ public class SkidDiscord extends SkidModule {
     private final Setting<String> applicationId = sgGeneral.add(new StringSetting.Builder()
         .name("application-id")
         .description("Your Discord application ID. Make an app named Skid in the Discord Developer Portal and upload the logo with asset key \"skid\".")
-        .defaultValue("")
+        .defaultValue("1583236280492236930")
         .build()
     );
 

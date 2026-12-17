@@ -97,7 +97,7 @@ Plus commands (`center`, `clear`, `fill`, `ghost`, `give`, `heads`, `kick`, `loc
 
 ## Discord presence
 
-`skid-discord` needs your own Discord application ID. Make an app named **Skid** in the [Discord Developer Portal](https://discord.com/developers/applications), upload the Skid logo as a Rich Presence asset with key `skid`, then paste the application ID in the module setting.
+`skid-discord` comes with the Skid Discord application ID already set. The app is made in the [Discord Developer Portal](https://discord.com/developers/applications) and has the Skid logo uploaded as a Rich Presence asset with key `skid`. You can change the `application-id` setting if you use your own app.
 
 ## Port notes
 
