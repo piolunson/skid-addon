@@ -23,7 +23,7 @@ import java.util.List;
 
 /**
  * Meteor adds one title screen credit line for each "meteor" entrypoint.
- * The merged addon has three entrypoints (core, Vector, Rejects), so hide the
+ * The merged addon has several entrypoints (core, Vector, Rejects, Christmas Gift), so hide the
  * duplicates and keep a single "#1 skid by piolunson" line. Clicking that line
  * opens the full credits screen.
  */
@@ -36,7 +36,8 @@ public class MixinTitleScreenCredits {
         AddonManager.ADDONS.removeIf(addon -> {
             String clazz = addon.getClass().getName();
             return clazz.equals("com.skid.vector.VectorAddon")
-                || clazz.equals("anticope.rejects.MeteorRejectsAddon");
+                || clazz.equals("anticope.rejects.MeteorRejectsAddon")
+                || clazz.equals("we.arketamine.christmasgift.ChristmasGiftAddon");
         });
     }
 
@@ -69,7 +70,8 @@ public class MixinTitleScreenCredits {
                     }
                 }
             } else if (addon.getClass().getName().equals("com.skid.vector.VectorAddon")
-                || addon.getClass().getName().equals("anticope.rejects.MeteorRejectsAddon")) {
+                || addon.getClass().getName().equals("anticope.rejects.MeteorRejectsAddon")
+                || addon.getClass().getName().equals("we.arketamine.christmasgift.ChristmasGiftAddon")) {
                 it.remove();
             }
         }

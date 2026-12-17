@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "christmas-gift",
+  "version": "${version}",
+  "name": "Christmas Gift",
+  "description": "TridentFly, Disabler and MaceKill modules.",
+  "authors": [
+    "piolunson"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "we.arketamine.christmasgift.ChristmasGiftAddon"
+    ]
+  },
+  "mixins": [
+    "christmas-gift.mixins.json"
+  ],
+  "depends": {
+    "java": ">=21",
+    "minecraft": "~${mc_version}",
+    "meteor-client": "*"
+  }
+}

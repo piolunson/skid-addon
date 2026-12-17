@@ -7,18 +7,21 @@ group = 'com.piolunson.skid'
 
 def coreJar = file('skid/build/libs/skid-core-1.0.0.jar')
 def rejectsJar = file('rejects/build/libs/skid-rejects-1.0.0.jar')
+def christmasGiftJar = file('christmas-gift/build/libs/skid-christmas-gift-1.0.0.jar')
 def finalJar = file("build/libs/skid-addon-${project.version}.jar")
 
 tasks.register('mergedJar') {
     group = 'build'
-    description = 'Builds the yarn + Mojang sub-projects and merges them into one addon jar.'
+    description = 'Builds the sub-projects and merges them into one addon jar.'
 
     dependsOn gradle.includedBuild('skid').task(':build')
     dependsOn gradle.includedBuild('rejects').task(':build')
+    dependsOn gradle.includedBuild('christmas-gift').task(':build')
 
     doLast {
         if (!coreJar.exists()) throw new GradleException("Missing core jar: ${coreJar}")
         if (!rejectsJar.exists()) throw new GradleException("Missing rejects jar: ${rejectsJar}")
+        if (!christmasGiftJar.exists()) throw new GradleException("Missing christmas-gift jar: ${christmasGiftJar}")
 
         finalJar.parentFile.mkdirs()
         if (finalJar.exists()) finalJar.delete()
@@ -27,6 +30,7 @@ tasks.register('mergedJar') {
                 'python3', file('scripts/merge_jars.py').absolutePath,
                 '--core', coreJar.absolutePath,
                 '--rejects', rejectsJar.absolutePath,
+                '--christmas-gift', christmasGiftJar.absolutePath,
                 '--out', finalJar.absolutePath,
                 '--version', project.version.toString(),
                 '--license', file('LICENSE').absolutePath

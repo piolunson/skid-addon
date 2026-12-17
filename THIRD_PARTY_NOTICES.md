@@ -34,6 +34,14 @@ This project combines code from these upstream projects. All original copyrights
 - Used in: `skid/src/main/java/com/skid/vector/commands/commands/BookDupeCommand.java`
 - Changes: ported from the 1.16.5 Meteor command API to the current Meteor command API; uses `BookUpdateC2SPacket(int slot, List<String> pages, Optional<String> title)`; registered in `VectorAddon`.
 
+## Christmas Gift
+
+- Source: https://gitlab.com/victor3423/christmas-gift (version 1.0.2, MC 1.21.11)
+- Authors: crabs3, victor
+- License: **CC0 1.0 Universal**
+- Used in: `christmas-gift/**`
+- Changes: integrated as a third Loom sub-build; modules moved to the Skid categories; separate title-screen credit removed; metadata replaced by the merged addon at packaging time.
+
 ## Bundled libraries (included as nested jars or classes)
 
 - **Baritone** (`com.github.rfresh2:baritone-fabric` / `meteordevelopment:baritone`) — LGPL-3.0

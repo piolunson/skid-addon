@@ -17,6 +17,7 @@ public class SkidCreditsScreen extends WindowScreen {
         add(theme.label("Vector Addon - cally72jhb")).expandX();
         add(theme.label("Meteor Rejects - Cloudburst, StormyBytes, AntiCope")).expandX();
         add(theme.label("Book Dupe - supakeks (original idea: Gaider10)")).expandX();
+        add(theme.label("Christmas Gift - crabs3, victor")).expandX();
 
         add(theme.horizontalSeparator()).expandX();
         add(theme.label("Combined, ported and maintained by piolunson")).expandX();

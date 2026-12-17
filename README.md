@@ -1,6 +1,6 @@
 # #1 skid by piolunson
 
-An all-in-one **Meteor Client** addon for **Minecraft 1.21.11** (Fabric). It merges four open-source projects into one jar:
+An all-in-one **Meteor Client** addon for **Minecraft 1.21.11** (Fabric). It merges five open-source projects into one jar:
 
 | Source | What was merged |
 |---|---|
@@ -8,6 +8,7 @@ An all-in-one **Meteor Client** addon for **Minecraft 1.21.11** (Fabric). It mer
 | [Vector Addon](https://github.com/cally72jhb/vector-addon) | Every module and command, ported from Minecraft 1.21.1 / Meteor 0.5.8 to Minecraft 1.21.11 / current Meteor. |
 | [Meteor Rejects](https://github.com/AntiCope/meteor-rejects) `latest-1.21.11` | Every module, command, HUD element, GUI theme, mixin and dependency. |
 | [Book Dupe Addon](https://github.com/supakeks/meteor-book-dupe-addon) | The `/dupe` command, ported to the current Meteor command API. |
+| [Christmas Gift](https://gitlab.com/victor3423/christmas-gift) | `TridentFly`, `Disabler` and `MaceKill` modules for Minecraft 1.21.11. |
 
 Total: **~148 modules**, plus commands, HUD elements and a GUI theme.
 
@@ -34,18 +35,20 @@ The final jar is written to `build/libs/skid-addon-1.0.0.jar`.
 
 ### How the build works
 
-The addon combines code that uses two different Minecraft mappings, so the repository has two independent Fabric Loom builds:
+The addon combines code that uses two different Minecraft mappings, so the repository has three independent Fabric Loom builds:
 
 - `skid/` — yarn mappings. Contains Skid (renamed Genyo), the ported Vector Addon and Book Dupe.
 - `rejects/` — Mojang mappings. Contains Meteor Rejects unchanged (except the mod id lookup and metadata).
+- `christmas-gift/` — Mojang mappings. Contains Christmas Gift (`TridentFly`, `Disabler`, `MaceKill`), with modules placed in Skid categories.
 
-Both are normal included builds in a Gradle composite build. `scripts/merge_jars.py` then merges the two remapped jars (classes, assets, mixins, access widener, nested libraries and `fabric.mod.json`) into one addon jar.
+All are normal included builds in a Gradle composite build. `scripts/merge_jars.py` then merges the remapped jars (classes, assets, mixins, access widener, nested libraries and `fabric.mod.json`) into one addon jar.
 
 You can also build only one side:
 
 ```bash
 ./gradlew -p skid build       # or: cd skid && ./gradlew build
 ./gradlew -p rejects build    # or: cd rejects && ./gradlew build
+./gradlew -p christmas-gift build
 ```
 
 ## Modules
@@ -63,6 +66,12 @@ Visual: `skid-capes`, `skid-logout-points`, `skid-logout-spots`, `skid-nametags`
 World: `fast-place`, `skid-auto-mine`, `skid-auto-mine-v2`, `skid-auto-penis`, `skid-auto-portal`, `skid-auto-tool`, `skid-auto-windmill`, `skid-ghost-blocks`, `skid-scaffold`, `skid-self-trap`, `skid-speedmine`, `skid-surround`, `skid-surround-v2`
 
 Also: 8 HUD elements, `Enemies` / `Skid` config tabs, commands (`enemies`, `export`, `discord`), custom sounds, capes/logout rendering.
+
+### Christmas Gift — 3 modules
+
+Combat: `mace-kill`
+
+Movement: `trident-fly`, `disabler`
 
 ### Vector (ported) — 31 modules
 
@@ -105,6 +114,7 @@ Plus commands (`center`, `clear`, `fill`, `ghost`, `give`, `heads`, `kick`, `loc
 - **cally72jhb** — Vector Addon
 - **Cloudburst, StormyBytes, AntiCope** — Meteor Rejects
 - **supakeks** (and Gaider10 for the original Book Dupe) — Book Dupe Addon
+- **crabs3, victor** — Christmas Gift
 - **MeteorDevelopment** — Meteor Client
 
 Packed and ported by **piolunson**. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for licenses.

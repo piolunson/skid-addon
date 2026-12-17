@@ -1,7 +1,9 @@
 rootProject.name = 'skid-addon'
 
-// Two independent Fabric Loom builds are combined into one addon jar:
-//  - skid:     yarn mappings  (Skid / ex-Genyo + ported Vector + Book Dupe)
-//  - rejects:  Mojang mappings (Meteor Rejects)
+// Independent Fabric Loom builds are combined into one addon jar:
+//  - skid:           yarn mappings  (Skid / ex-Genyo + ported Vector + Book Dupe)
+//  - rejects:        Mojang mappings (Meteor Rejects)
+//  - christmas-gift: Mojang mappings (Christmas Gift: TridentFly, Disabler, MaceKill)
 includeBuild('skid')
 includeBuild('rejects')
+includeBuild('christmas-gift')

@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "we.arketamine.christmasgift.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientInputAccessor",
+    "ClientLevelAccessor",
+    "ConnectionMixin",
+    "EntityRotationAccessor",
+    "LivingEntityMixin",
+    "LocalPlayerMixin",
+    "MultiPlayerGameModeInvoker",
+    "MultiPlayerGameModeMixin",
+    "PacketProcessorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

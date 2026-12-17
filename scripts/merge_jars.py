@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Merge the two mapping sub-builds (yarn core + mojmap rejects) into one addon jar."""
+"""Merge the mapping sub-builds (yarn core + mojmap rejects + mojmap christmas-gift) into one addon jar."""
 import argparse
 import json
 import os
 import sys
 import zipfile
 
-SKIP_PREFIXES_REJECTS = ("META-INF/maven/", )
+SKIP_PREFIXES = ("META-INF/maven/", )
 
 
 def read_zip(path):
@@ -43,6 +43,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--core", required=True)
     ap.add_argument("--rejects", required=True)
+    ap.add_argument("--christmas-gift", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--version", required=True)
     ap.add_argument("--license", default=None)
@@ -50,9 +51,11 @@ def main():
 
     core, core_order = read_zip(args.core)
     rejects, rejects_order = read_zip(args.rejects)
+    christmas, christmas_order = read_zip(args.christmas_gift)
 
     core_fmj = json.loads(core["fabric.mod.json"])
     rejects_fmj = json.loads(rejects["fabric.mod.json"])
+    christmas_fmj = json.loads(christmas["fabric.mod.json"])
 
     core_aw_name = core_fmj.get("accessWidener")
     rejects_aw_name = rejects_fmj.get("accessWidener")
@@ -62,7 +65,6 @@ def main():
     )
 
     out = {}
-    origin = {}
 
     def add(name, data, src):
         if name in out:
@@ -70,7 +72,6 @@ def main():
                 print(f"WARNING: conflicting duplicate entry {name} ({src}); keeping first", file=sys.stderr)
             return
         out[name] = data
-        origin[name] = src
 
     # ---- core entries ----
     for name in core_order:
@@ -80,22 +81,27 @@ def main():
             continue
         add(name, core[name], "core")
 
-    # ---- rejects entries ----
-    for name in rejects_order:
-        if name in ("fabric.mod.json", "META-INF/MANIFEST.MF", rejects_aw_name, "LICENSE"):
-            continue
-        if name.startswith("LICENSE"):
-            continue
-        if any(name.startswith(p) for p in SKIP_PREFIXES_REJECTS):
-            continue
-        add(name, rejects[name], "rejects")
+    # ---- extra sub-build entries ----
+    for entries, order, fmj, src in (
+        (rejects, rejects_order, rejects_fmj, "rejects"),
+        (christmas, christmas_order, christmas_fmj, "christmas-gift"),
+    ):
+        aw_name = fmj.get("accessWidener")
+        for name in order:
+            if name in ("fabric.mod.json", "META-INF/MANIFEST.MF", aw_name, "LICENSE"):
+                continue
+            if name.startswith("LICENSE"):
+                continue
+            if any(name.startswith(p) for p in SKIP_PREFIXES):
+                continue
+            add(name, entries[name], src)
 
     # ---- manifest (keep core's Loom manifest) ----
     out["META-INF/MANIFEST.MF"] = core["META-INF/MANIFEST.MF"]
 
     # ---- access widener ----
-    aw_name = "skid.accesswidener"
-    out[aw_name] = merged_aw
+    aw_out_name = "skid.accesswidener"
+    out[aw_out_name] = merged_aw
 
     # ---- licenses ----
     if args.license and os.path.exists(args.license):
@@ -107,7 +113,7 @@ def main():
     # ---- fabric.mod.json ----
     jars = []
     seen_jars = set()
-    for fmj in (core_fmj, rejects_fmj):
+    for fmj in (core_fmj, rejects_fmj, christmas_fmj):
         for j in fmj.get("jars", []):
             f = j["file"]
             if f not in seen_jars:
@@ -116,10 +122,18 @@ def main():
 
     entrypoints = {
         "main": core_fmj["entrypoints"].get("main", []),
-        "meteor": core_fmj["entrypoints"].get("meteor", []) + rejects_fmj["entrypoints"].get("meteor", []),
+        "meteor": (
+            core_fmj["entrypoints"].get("meteor", [])
+            + rejects_fmj["entrypoints"].get("meteor", [])
+            + christmas_fmj["entrypoints"].get("meteor", [])
+        ),
         "seedcrackerx": rejects_fmj["entrypoints"].get("seedcrackerx", []),
     }
-    mixins = core_fmj.get("mixins", []) + rejects_fmj.get("mixins", [])
+    mixins = (
+        core_fmj.get("mixins", [])
+        + rejects_fmj.get("mixins", [])
+        + christmas_fmj.get("mixins", [])
+    )
 
     authors = ["piolunson"]
 
@@ -128,7 +142,7 @@ def main():
         "id": "skid",
         "version": args.version,
         "name": "#1 skid by piolunson",
-        "description": "All-in-one Meteor Client addon: Skid (Genyo 2.2.2) + Vector + Meteor Rejects + Book Dupe.",
+        "description": "All-in-one Meteor Client addon: Skid (Genyo 2.2.2) + Vector + Meteor Rejects + Book Dupe + Christmas Gift.",
         "authors": authors,
         "contact": {
             "homepage": "https://github.com/piolunson/skid-addon",
@@ -140,7 +154,7 @@ def main():
         "environment": "client",
         "entrypoints": entrypoints,
         "mixins": mixins,
-        "accessWidener": aw_name,
+        "accessWidener": aw_out_name,
         "custom": {
             "meteor-client:color": "0,242,255",
             "github:sha": os.environ.get("GITHUB_SHA", ""),
