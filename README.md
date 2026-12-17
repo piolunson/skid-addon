@@ -1,5 +1,7 @@
 # #1 skid by piolunson
 
+<img src="skid/src/main/resources/assets/skid/skid-full.png" alt="#1 skid by piolunson" width="420"/>
+
 An all-in-one **Meteor Client** addon for **Minecraft 1.21.11** (Fabric). It merges five open-source projects into one jar:
 
 | Source | What was merged |
