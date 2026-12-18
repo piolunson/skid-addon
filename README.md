@@ -81,7 +81,7 @@ Combat: `packet-hole-fill`, `surround-plus`
 
 Misc: `anti-screen`, `auto-pearl-throw`, `no-collision`, `no-world-border`, `packet-place`, `ping-spoof`, `placeholders`
 
-Movement: `edge-jump`, `entity-fly`, `entity-phase`, `fly`, `no-fall-plus`, `packet-digits`, `vector-packet-fly`, `packet-fly-old`, `rubberband-fly`, `smart-sprint`, `tick-shift`
+Movement: `edge-jump`, `entity-fly`, `entity-phase`, `fly`, `no-fall-plus`, `packet-digits`, `vector-packet-fly`, `packet-fly-old`, `rubberband-fly`, `spoof-flight`, `smart-sprint`, `tick-shift`
 
 Player: `auto-ragequit`, `auto-steal`, `inventory-scroll`, `item-frame-placer`, `item-release`, `vector-no-swing`, `portal-god-mode`
 

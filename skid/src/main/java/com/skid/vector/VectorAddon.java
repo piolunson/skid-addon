@@ -56,6 +56,7 @@ public class VectorAddon extends MeteorAddon {
         Modules.get().add(new PacketDigits());
         Modules.get().add(new PacketFly());
         Modules.get().add(new RubberbandFly());
+        Modules.get().add(new SpoofFlight());
         Modules.get().add(new SmartSprint());
 
         Modules.get().add(new PacketFlyOld());
